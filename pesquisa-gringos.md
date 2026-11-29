@@ -275,3 +275,6 @@ Instagram pela extensão (sem bloqueio), cópias baixáveis no YouTube Shorts/Ti
 179 QUERO · E se um bicho vivesse no ventilador de teto (ficção) · @oddly.adapted · TikTok 7710438152699170061
 180 VÍDEO · Pescador solta baleia presa na rede (avisar: o certo é chamar o resgate) · @hoopssaga1 · TikTok 7705846582368849183
 
+
+# Garimpo Rodadas 11–13 (Reels 181–240) — 29/11/2026
+192 mapeados, 179 acima de 10 mi; 60 escolhidos (todos > 10 mi, com cópia baixável). Detalhes completos no scratchpad r11/GARIMPO_R11.md. Robô do IG Intelligence rodado (pouco volume; limite da API do IG atingido no monitor de perfis); a maior parte veio dos Shorts do YouTube (Zack 27, Kurzgesagt 14, AumSum 8, hoopssaga1 5, mastermind 4, mildly.elsewhere 1, thexoutliners 1).
