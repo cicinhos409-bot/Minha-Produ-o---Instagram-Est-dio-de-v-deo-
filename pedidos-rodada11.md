@@ -14,6 +14,16 @@ Virais > 10 mi (gringa). Estilo Lowpoly 3D desmontando, short, montagem claude, 
 | 188 | LUA | Buraco negro do tamanho de uma moeda (hipótese) | https://www.youtube.com/shorts/n2sn4kkkGQM · @kurzgesagt · 20 mi (YouTube) views | e98a773d-c65d-4826-988e-24ee692e1f02 |
 | 189 | VIDEO | Dentro do apontador (piada) | https://www.youtube.com/shorts/RQ6-QBj-tYE · @zackdfilms · 26 mi (YouTube) views | b47d7440-2694-47f9-ba43-0205dae008c1 |
 | 190 | ESTILOS | E se a água fosse de ouro | https://www.youtube.com/shorts/_AOqmumeUm4 · @AumSum · 32 mi (YouTube) views | a906d063-e8ce-484c-ab84-2a84fe519faf |
+| 191 | SISTEMA | Como ganhar no esconde-esconde | https://www.youtube.com/shorts/OXRzmyOMKVw · @zackdfilms · 48 mi (YouTube) views | d2361adc-23db-4992-9554-86d705bdddac |
+| 192 | ROTEIRO | E se a Terra fosse um cubo (hipótese) | https://www.youtube.com/shorts/LNv4y3wPQA0 · @kurzgesagt · 13 mi (YouTube) views | ef1c1bcf-607a-4a5f-a93a-4020327747ab |
+| 193 | CANAL | O Modo Banheiro do cinema (ficção) | https://www.youtube.com/shorts/l85TVfe-wo0 · @zackdfilms · 40 mi (YouTube) views | 9d94f8c4-e186-414f-8f19-a6d281a34ea0 |
+| 194 | DARK | A enguia que escapa do estômago do peixe | https://www.youtube.com/shorts/oiet6vWOciM · @zackdfilms · 37 mi (YouTube) views | f645f31a-4ede-43c6-b667-b25986faea65 |
+| 195 | ANIMADO | Daria pra trazer o Everest pro Brasil? (hipótese) | https://www.youtube.com/shorts/0Ofvs3j6PaQ · @zackdfilms · 21 mi (YouTube) views | 58169cb9-5ce4-4e26-99d0-36fa5aabbb94 |
+| 196 | CURIOSO | E se você tivesse coração de beija-flor (hipótese) | https://www.youtube.com/shorts/ob4_mDwWkM0 · @zackdfilms · 33 mi (YouTube) views | 5f297961-5b3e-4085-bee7-c2ed1aa0afb4 |
+| 197 | SEGREDO | A etiqueta de tinta antifurto | https://www.youtube.com/shorts/NNIK86faGPE · @zackdfilms · 26 mi (YouTube) views | cfa2b31d-fbcc-4556-a02e-5cf92b177cdd |
+| 198 | PASSO | Caixa de sapato vira projetor | https://www.youtube.com/shorts/YT3OiJbpd-I · @zackdfilms · 30 mi (YouTube) views | 7f9d40ea-bf08-46d2-9f43-2fa92110b5f4 |
+| 199 | QUERO | Antimatéria na banana | https://www.youtube.com/shorts/Pj20omaP7WI · @kurzgesagt · 14 mi (YouTube) views | 3d9fa4d9-1529-4883-a1be-677d0969b9ea |
+| 200 | VÍDEO | O caminhão que passa por cima sem esmagar | https://www.youtube.com/shorts/Myjedyp5Iwo · @zackdfilms · 24 mi (YouTube) views | 8aad1573-17ae-48df-aed0-bab54f1fe4e6 |
 
 ## Agendamento (Instagram @cicero.cf.ofcl, 29/11/2026, horário de Brasília)
-181 17:00 · 182 17:30 · 183 18:00 · 184 18:30 · 185 19:00 · 186 19:30 · 187 20:00 (Reels + feed, legenda = só a CTA; via Publicação do UMBRA → Publora). 188–190 entram à noite quando terminarem de gravar.
+181 17:00 · 182 17:30 · 183 18:00 · 184 18:30 · 191 18:45 · 185 19:00 · 192 19:15 · 186 19:30 · 193 19:45 · 187 20:00 · 194 20:15 · 188 20:30 · 195 20:45 · 189 21:00 · 196 21:15 · 190 21:30 · 197 22:00 · 198 22:30 · 199 23:00 · 200 23:30 (20 posts, Reels + feed, legenda = só a CTA; via Publicação do UMBRA → Publora).

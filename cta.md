@@ -218,3 +218,13 @@
 188 LUA — [série / parte 2 (bola de futebol)] 🕳️ Parte 2: e se o buraco negro fosse do tamanho de uma bola de futebol? Comenta LUA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
 189 VIDEO — [pedido do público (que objeto ver por dentro)] ✏️ Que outro objeto você quer ver por dentro? Me fala aqui e comenta VIDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
 190 ESTILOS — [sem aparecer (sem câmera, sem desenhar)] 🪙 Esse vídeo eu fiz sem câmera, sem desenhar e sem aparecer, só com IA. Comenta ESTILOS que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+191 SISTEMA — [pergunta (esconderijo mais genial)] 🙈 Qual foi o seu esconderijo mais genial? Comenta SISTEMA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+192 ROTEIRO — [mandar pra alguém (amigo terraplanista)] 🧊 Manda pro amigo que ainda acha que a Terra é plana. Comenta ROTEIRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+193 CANAL — [bastidor (animei sem sair do sofá)] 🍿 Esse cinema inteiro eu animei com IA, sem sair do sofá. Comenta CANAL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+194 DARK — [salvar (pra contar no churrasco)] 🐍 Salva pra contar essa no próximo churrasco. Comenta DARK que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+195 ANIMADO — [pergunta divertida (em qual praia?)] 🏔️ Em qual praia você colocaria o Everest? Comenta ANIMADO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+196 CURIOSO — [A/B (beija-flor ou o seu)] 🐦 Coração de beija-flor ou o seu mesmo? Comenta CURIOSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+197 SEGREDO — [lição do vídeo (não compensa)] 🏷️ Moral da história: não compensa, nem em desenho animado. Comenta SEGREDO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+198 PASSO — [passo a passo] 📦 Quer o passo a passo pra fazer um vídeo desses? Comenta PASSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+199 QUERO — [pergunta (vai olhar diferente pra fruteira?)] 🍌 Vai olhar diferente pra fruteira agora? Comenta QUERO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+200 VÍDEO — [mandar pra alguém (amigo caminhoneiro)] 🚚 Manda pro seu amigo caminhoneiro. Comenta VÍDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
