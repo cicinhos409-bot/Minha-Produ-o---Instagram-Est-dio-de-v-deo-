@@ -208,3 +208,13 @@
 178 PASSO — [lição do vídeo (um passo de cada vez)] 🐘 Aprender é assim: um passo de cada vez, igual o filhote. Comenta PASSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
 179 QUERO — [pergunta do viral (deixava ou expulsava?)] 🪭 Você deixava esse bicho morar no seu ventilador ou mandava embora? Me conta aqui. Comenta QUERO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
 180 VÍDEO — [mandar pra alguém (quem ama baleia)] 🐋 Manda pra quem ama baleia. Comenta VÍDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+181 TURBINA — [pergunta divertida (acreditou por quantos segundos?)] 🐹 Você acreditou no hamster por quantos segundos? Comenta TURBINA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+182 QUADRO — [A/B (o que é pior?)] 🪨 O que é pior: A) carregar balde de pedra ou B) mastigar a água? Responde e comenta QUADRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+183 JANELA — [salvar (pra quando cair na piscina)] 💧 Salva pra quando cair água no ouvido na piscina. Comenta JANELA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+184 CANETA — [marcar amigo (quem reclama da metade menor)] 🥪 Marca aquele amigo que sempre reclama que ficou com a metade menor. Comenta CANETA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+185 SOL — [bastidor (ironia: vídeo de câmera feito sem câmera)] 📷 Irônico: um vídeo sobre câmera feito sem câmera nenhuma, só com IA. Comenta SOL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+186 ORIGEM — [reação (se arrepiou?)] 🐋 Se arrepiou com essa baleia? Comenta ORIGEM que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+187 POLVO — [objeção (não sei animar em 3D)] 🦜 Acha que precisa saber animar em 3D pra fazer um vídeo desses? Não precisa. Comenta POLVO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+188 LUA — [série / parte 2 (bola de futebol)] 🕳️ Parte 2: e se o buraco negro fosse do tamanho de uma bola de futebol? Comenta LUA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+189 VIDEO — [pedido do público (que objeto ver por dentro)] ✏️ Que outro objeto você quer ver por dentro? Me fala aqui e comenta VIDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+190 ESTILOS — [sem aparecer (sem câmera, sem desenhar)] 🪙 Esse vídeo eu fiz sem câmera, sem desenhar e sem aparecer, só com IA. Comenta ESTILOS que eu te mando no direct onde aprender a fazer os seus vídeos animados.
