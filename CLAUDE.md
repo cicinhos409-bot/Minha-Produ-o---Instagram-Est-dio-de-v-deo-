@@ -245,8 +245,28 @@ Só estas 20 disparam a DM. Todo roteiro/legenda deve usar UMA delas no CTA ("Co
 | 198 | Caixa de sapato vira projetor (orig. @zackdfilms) | PASSO |
 | 199 | Antimatéria na banana (orig. @kurzgesagt) | QUERO |
 | 200 | O caminhão que passa por cima sem esmagar (orig. @zackdfilms) | VÍDEO |
+| 201 | Insetos e o cortador de grama (orig. @zackdfilms) | TURBINA |
+| 202 | Como o tubarão-charuto morde baleias (orig. @zackdfilms) | QUADRO |
+| 203 | Caiu num poço de 18 metros (história real) (orig. @zackdfilms) | JANELA |
+| 204 | E se as unhas tivessem 30 metros (ficção) (orig. @AumSum) | CANETA |
+| 205 | E se a Terra fosse duas vezes maior (hipótese) (orig. @kurzgesagt) | SOL |
+| 206 | Lulu, a porca que salvou a dona (história real) (orig. @hoopssaga1) | ORIGEM |
+| 207 | Um machucado muda o próximo chifre do cervo (orig. @zackdfilms) | POLVO |
+| 208 | Quantas luas a Terra aguentaria (orig. @kurzgesagt) | LUA |
+| 209 | A charada do real que sumiu (orig. @zackdfilms) | VIDEO |
+| 210 | O berço tradicional mongol (orig. @zackdfilms) | ESTILOS |
+| 211 | Como funciona o laser (orig. @kurzgesagt) | SISTEMA |
+| 212 | Gêmeos trapaceiam na ultramaratona (história real) (orig. @zackdfilms) | ROTEIRO |
+| 213 | O banho quente de Alcatraz (lenda) (orig. @zackdfilms) | CANAL |
+| 214 | D.B. Cooper, o maior mistério do FBI (orig. @thexoutliners) | DARK |
+| 215 | A origem do ursinho de pelúcia (orig. @zackdfilms) | ANIMADO |
+| 216 | O casco machucado da vaca (orig. @zackdfilms) | CURIOSO |
+| 217 | E se o cabelo tivesse nervos (hipótese) (orig. @zackdfilms) | SEGREDO |
+| 218 | Como achar coisas pequenas no chão (orig. @zackdfilms) | PASSO |
+| 219 | Dá pra viver para sempre? (orig. @kurzgesagt) | QUERO |
+| 220 | Os livros que se mexem (lenticular) (orig. @zackdfilms) | VÍDEO |
 
-Roteiros completos em `roteiros.md`. Descrição dos Reels = SÓ a CTA de `cta.md` (sem título e SEM hashtags). Rodadas 1 (Reels 01–20), 2 (21–40) e 3 (41–60), com roteiros e CTAs em `roteiros.md`/`cta.md`, usam as 20 palavras na mesma ordem. Rodada 4 (61–80): formato "Construa do zero" com gancho de duplo sentido ("Se você X, você não tem Y. Tem Z."), até 40 s (~95–105 palavras). Rodada 5 (81–100): mesmo formato "Construa do zero". Rodada 6 (101–120): nova estratégia — roteiros modelados em virais gringos de animação 3D/2D com +1 mi de views (pesquisa em `pesquisa-gringos.md`; formatos "E se…", "Como funciona", "O que acontece no seu corpo" e história real). Rodada 7 (121–128): versões brasileiras de virais gringos (transcrição do original adaptada, ~1 min, ~190–210 palavras). Rodada 8 (129–140): clones dos Reels do Garimpo com cena mundo3d (pedidos em `pedidos-rodada8.md`). A partir da Rodada 8, todo roteiro segue a seção "Fórmula de copy = a do viral de referência" abaixo (desde a Rodada 9: só acima de 3 mi). Rodada 9 (141–160): 20 clones de virais acima de 3 mi (pedidos em `pedidos-rodada9.md`). Rodada 9 completa (141–160). Rodada 10 completa (161–180): garimpo em `pesquisa-gringos.md`, pedidos em `pedidos-rodada10.md`. Rodada 11 completa (181–200, postados em 29/11; pedidos em `pedidos-rodada11.md`); o próximo Reel (201) usa TURBINA. Rodadas 11–13 (181–240): 60 Reels de virais > 10 mi para 29/11, 30/11 e 01/12 (20 por dia); garimpo de ~150 Reels em `pesquisa-gringos.md`.
+Roteiros completos em `roteiros.md`. Descrição dos Reels = SÓ a CTA de `cta.md` (sem título e SEM hashtags). Rodadas 1 (Reels 01–20), 2 (21–40) e 3 (41–60), com roteiros e CTAs em `roteiros.md`/`cta.md`, usam as 20 palavras na mesma ordem. Rodada 4 (61–80): formato "Construa do zero" com gancho de duplo sentido ("Se você X, você não tem Y. Tem Z."), até 40 s (~95–105 palavras). Rodada 5 (81–100): mesmo formato "Construa do zero". Rodada 6 (101–120): nova estratégia — roteiros modelados em virais gringos de animação 3D/2D com +1 mi de views (pesquisa em `pesquisa-gringos.md`; formatos "E se…", "Como funciona", "O que acontece no seu corpo" e história real). Rodada 7 (121–128): versões brasileiras de virais gringos (transcrição do original adaptada, ~1 min, ~190–210 palavras). Rodada 8 (129–140): clones dos Reels do Garimpo com cena mundo3d (pedidos em `pedidos-rodada8.md`). A partir da Rodada 8, todo roteiro segue a seção "Fórmula de copy = a do viral de referência" abaixo (desde a Rodada 9: só acima de 3 mi). Rodada 9 (141–160): 20 clones de virais acima de 3 mi (pedidos em `pedidos-rodada9.md`). Rodada 9 completa (141–160). Rodada 10 completa (161–180): garimpo em `pesquisa-gringos.md`, pedidos em `pedidos-rodada10.md`. Rodada 11 completa (181–200, postados em 29/11; pedidos em `pedidos-rodada11.md`); Rodada 12 (201–220, agendados para 30/11; pedidos em `pedidos-rodada12.md`); o próximo Reel (221) usa TURBINA. Rodadas 11–13 (181–240): 60 Reels de virais > 10 mi para 29/11, 30/11 e 01/12 (20 por dia); garimpo de ~150 Reels em `pesquisa-gringos.md`.
 
 ## CTAs sempre diferentes (regra do usuário)
 - A palavra-chave continua sendo SEMPRE uma das 20 da tabela acima (automação Youze já configurada; não inventar palavra nova).

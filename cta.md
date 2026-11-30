@@ -228,3 +228,23 @@
 198 PASSO — [passo a passo] 📦 Quer o passo a passo pra fazer um vídeo desses? Comenta PASSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
 199 QUERO — [pergunta (vai olhar diferente pra fruteira?)] 🍌 Vai olhar diferente pra fruteira agora? Comenta QUERO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
 200 VÍDEO — [mandar pra alguém (amigo caminhoneiro)] 🚚 Manda pro seu amigo caminhoneiro. Comenta VÍDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+201 TURBINA — [pergunta (vai deixar um cantinho sem cortar?)] 🌱 E aí, vai deixar um cantinho sem cortar? Comenta TURBINA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+202 QUADRO — [salvar (pra contar na próxima ida à praia)] 🦈 Salva pra contar essa na próxima ida à praia. Comenta QUADRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+203 JANELA — [reação (segurou a respiração até o final?)] 😮‍💨 Segurou a respiração até o final? Comenta JANELA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+204 CANETA — [A/B (escorregador ou entrega no 5º andar)] 💅 Escorregador ou entrega no quinto andar: pra que você usaria? Comenta CANETA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+205 SOL — [série / parte 2 (e se fosse metade?)] 🌍 Parte 2: e se a Terra fosse metade do tamanho? Comenta SOL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+206 ORIGEM — [mandar pra alguém (quem acha que porco não é pet)] 🐷 Manda pra quem acha que porco não pode ser bicho de estimação. Comenta ORIGEM que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+207 POLVO — [objeção (não sei desenhar)] 🦌 Não sabe desenhar nem um cervo? Nem precisa. Comenta POLVO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+208 LUA — [pergunta do viral / escolha (1, 3 ou 7 luas?)] 🌕 Uma, três ou sete: quantas luas você escolheria? Comenta LUA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+209 VIDEO — [desafio (acertou antes da resposta?)] 🤔 Acertou antes da resposta? Conta aqui. Comenta VIDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+210 ESTILOS — [bastidor / sem aparecer (ninguém filmou)] 👶 Ninguém filmou esse berço: animei tudo com IA, sem câmera e sem aparecer. Comenta ESTILOS que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+211 SISTEMA — [bastidor + pergunta (animar um coral desses com IA)] 🔴 Quer animar um coral de luz desses com IA? Comenta SISTEMA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+212 ROTEIRO — [marcar amigo (o que tem irmão igualzinho)] 👯 Marca aquele amigo que tem um irmão igualzinho. Comenta ROTEIRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+213 CANAL — [A/B (lenda ou verdade?)] 🚿 Lenda ou verdade? Escolhe uma. Comenta CANAL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+214 DARK — [salvar + mandar pra alguém (amigo que adora mistério)] 🪂 Salva esse vídeo e manda pro amigo que adora um mistério. Comenta DARK que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+215 ANIMADO — [pergunta nostálgica (ursinho de infância)] 🧸 Você ainda tem o seu ursinho de infância? Comenta ANIMADO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+216 CURIOSO — [compartilhar conhecimento (agora sabe e vai contar)] 🐄 Você sabia disso? Agora sabe, e vai contar pra todo mundo. Comenta CURIOSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+217 SEGREDO — [escolha (topa ou passa?)] 💇 Cabelo que se mexe sozinho: topa ou passa? Me diz aqui e comenta SEGREDO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+218 PASSO — [salvar + passo a passo] 🔦 Salva essa, que um dia você vai precisar. Quer o passo a passo pra animar dicas assim? Comenta PASSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+219 QUERO — [pergunta (até quantos anos você queria viver?)] ⏳ Até quantos anos você queria viver? Responde aí e comenta QUERO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+220 VÍDEO — [sem câmera (animar sem câmera nenhuma)] 📖 Quer animar umas assim, sem câmera nenhuma? Comenta VÍDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
