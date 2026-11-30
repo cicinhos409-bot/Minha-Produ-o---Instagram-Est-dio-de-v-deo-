@@ -860,3 +860,353 @@ Afinal, até que idade dá pra viver? Quando alguém morre de velhice, na verdad
 Original: https://www.youtube.com/shorts/P0xEjb7Th6Q · @zackdfilms · 22 mi (YouTube) views
 
 Tira uma foto da menina de bicicleta, depois outra uma fração de segundo depois, e mais algumas, cada uma pegando o próximo movimento dela. Agora corta cada foto em centenas de tirinhas bem finas, e enfileira uma tira de cada foto, uma do lado da outra, repetindo esse padrão na imagem inteira. Depois coloca por cima uma folha de lentes minúsculas e curvinhas. Cada lente desvia a luz na sua direção e mostra uma tira só, enquanto as outras ficam escondidas. Assim, as tiras que você vê formam uma imagem nítida. Agora, quando você vira a página, uma aba escondida puxa a imagem e desliza ela um tiquinho. Isso faz cada lente passar pra próxima tira, e depois por todas as outras, num piscar de olhos. É o mesmo truque daquelas figurinhas que mudam quando você inclina. Quer animar umas assim, sem câmera nenhuma? Comenta VÍDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 221 · TURBINA · Como o caça pousa no porta-aviões
+Original: https://www.youtube.com/shorts/ouss9FuL5Lk · @zackdfilms · 21 mi (YouTube) views
+
+Na hora de pousar no porta-aviões, o piloto empurra o acelerador pra frente e deixa os motores na potência máxima. Parece o contrário de um pouso, até você perceber que, embaixo do avião, um gancho tenta agarrar um cabo esticado no convés. Se ele pega, o cabo segura o caça e para tudo em segundos. Mas o piloto acelera antes de saber se o gancho pegou, porque, se errar, o caça já está rápido o bastante pra decolar de novo, em vez de cair no mar. Você teria coragem de acelerar pra pousar? Comenta TURBINA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 222 · QUADRO · A máquina de filme de 1800 (mutoscópio)
+Original: https://www.youtube.com/shorts/fXI5GUXXn4I · @zackdfilms · 12 mi (YouTube) views
+
+Você coloca uma moeda, ela cai entre duas placas e para em cima de um vão. Aí, ao girar a manivela, um braço de metal empurra a moeda e solta uma engrenagem, que faz o rolo girar. Centenas de cartões com fotos batem numa barra, dobram e estalam um por um. E essa pressão acende uma lâmpada, iluminando as fotos no visor, como um filme. Era o mutoscópio, do fim do século dezenove. Manda pro seu avô e pergunta se ele já viu um desses. Comenta QUADRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 223 · JANELA · O despertador de água de Platão
+Original: https://www.youtube.com/shorts/cGUU4D4ktic · @zackdfilms · 12 mi (YouTube) views
+
+Dizem que Platão tinha um despertador de água. Um vaso com um furinho no fundo ia enchendo o jarro de baixo bem devagar, enquanto ele dormia. Depois de umas seis horas, o jarro enchia, e um cano escondido puxava toda a água pra um vaso fechado. A água empurrava o ar por um bico fininho, que apitava alto o bastante pra acordar Platão de manhã. Marca aquele amigo que não acorda nem com três despertadores. Comenta JANELA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 224 · CANETA · Como nasceu o Senhor Cabeça de Batata (TROCA)
+Original: https://www.youtube.com/shorts/XFY7-td3LA8 · @zackdfilms · 35 mi (YouTube) views
+
+Ele espetou olhos de plástico numa batata de verdade, depois um nariz, um bigode e um chapéu. Uma fábrica de brinquedos começou a vender as peças em caixinhas. Mas as pontas afiadas furavam o dedo das crianças, então trocaram por pontas sem corte. Só que aí as peças não entravam na batata de verdade. Então trocaram a batata por uma de plástico, e nasceu o Senhor Cabeça de Batata. Montei essa batata com IA, sem desenhar nada. Comenta CANETA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 225 · SOL · Ele pinta bichinhos em chiclete na calçada (TROCA)
+Original: https://www.youtube.com/shorts/98kY56an30w · @zackdfilms · 21 mi (YouTube) views
+
+Ele passa o maçarico no chiclete da calçada, mas não é pra tirar. Ele aquece e cobre com três camadas de verniz, até virar uma base lisinha. Depois, com um pincel minúsculo, pinta um bichinho. Esse é o Ben Wilson, de Londres. A polícia achou que era vandalismo e prendeu ele. Mas muita gente defendeu, até policiais do bairro. A acusação caiu, e ele pinta até hoje. Salva e repara no próximo chiclete da calçada. Comenta SOL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 226 · ORIGEM · A tinta feita da fumaça do caminhão (TROCA)
+Original: https://www.youtube.com/shorts/NkL9YaDqNTU · @zackdfilms · 20 mi (YouTube) views
+
+O tubo foi encaixado no escapamento do caminhão e prendeu toda aquela fumaça preta. Lá dentro, uma carga elétrica puxava as partículas de carbono. Depois de alguns dias, o cilindro estava cheio de um pó preto fininho, cheio de substâncias tóxicas. Então ele foi lavado num laboratório até sobrar só o carbono. Aí foi moído, misturado com líquido e colocado em tubinhos, pra artistas pintarem. Virou tinta de fumaça. Você escreveria com ela? Comenta ORIGEM que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 227 · POLVO · A armadilha de escada dos corvos (TROCA)
+Original: https://www.youtube.com/shorts/vb_fuTm2FMU · @zackdfilms · 19 mi (YouTube) views
+
+Ele jogou carne dentro da gaiola, mas deixou o teto aberto. Por dias, os corvos entravam voando pra comer e saíam livres. Mas quando eles acharam que ali era seguro, ele fechou o teto com tela e deixou aberta só uma escada no meio. Os corvos entraram como sempre, descendo pelos vãos da escada de asa fechada. Só que, pra sair, eles precisam abrir as asas pra voar, e o vão é estreito demais. Aí ficam presos lá dentro, sem se machucar. Quem foi mais esperto: o corvo ou quem montou a armadilha? Comenta POLVO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 228 · LUA · Por que a tartaruga-de-couro chora (TROCA)
+Original: https://www.youtube.com/shorts/Zy__AZ9WiCM · @zackdfilms · 17 mi (YouTube) views
+
+A tartaruga chora enquanto bota os ovos, mas não é porque ela está triste. É que ela come quase só água-viva e bebe quase só água salgada. Aí o sangue dela ficaria cheio de sal, e isso poderia fazer os órgãos pararem. Então, em vez disso, o sal é filtrado por duas glândulas perto dos olhos e sai em forma de lágrima. Por isso ela chora sem parar, o tempo todo, pra conseguir sobreviver. Manda pra quem acha que tartaruga chora de tristeza. Comenta LUA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 229 · VIDEO · O bichinho que some num piscar (colêmbolo)
+Original: https://www.youtube.com/shorts/vpTa-qK6h78 · @zackdfilms · 12 mi (YouTube) views
+
+Quando você encosta nesse bichinho, ele some no ar. Numa câmera comum, só aparece um borrão. Como ele some? Uma forquilha embaixo da barriga dispara, bate no chão e joga o bicho pro alto, girando dezenas de vezes num piscar de olhos. Pra não cair errado, ele estica um tubinho grudento da barriga, que gruda no chão na queda, e ele pousa perfeito. É o colêmbolo. Piscou e perdeu? Assiste de novo e comenta VIDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 230 · ESTILOS · A camisa branca com um ponto preto
+Original: https://www.youtube.com/shorts/v7RMXy04UoI · @zackdfilms · 12 mi (YouTube) views
+
+Uma professora desenhou um ponto preto na camiseta toda branca e perguntou pra turma: o que vocês estão vendo? Todo mundo apontou pro ponto. E o resto da camiseta? Ninguém falou dele. Ela explicou que alguém pode ser gentil com você dez vezes e te decepcionar uma vez só, e é esse momento que fica. O cérebro presta mais atenção no que parece errado. Marca alguém que precisa ver o resto da camiseta hoje. Comenta ESTILOS que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 231 · SISTEMA · Por que deixar a aranha de casa em paz
+Original: https://www.youtube.com/shorts/P0ZY_RrP2jo · @zackdfilms · 12 mi (YouTube) views
+
+Você coloca um copo em cima da aranha, passa uma espátula por baixo e leva ela lá pra fora. Você acha que salvou a aranha, mas pode ter acabado de matar ela. É que algumas aranhas evoluíram pra viver em cavernas secas. Quando a gente construiu casas, elas se mudaram junto, porque uma casa é uma caverna das boas. Lá fora, elas enfrentam frio, chuva e bichos que não conhecem. Viu uma no canto do quarto? Deixa ela quieta: ela come mosquito de graça. Deixa ou leva pra fora? Comenta SISTEMA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 232 · ROTEIRO · O paradoxo da escada
+Original: https://www.youtube.com/shorts/BT9qe_6onxw · @zackdfilms · 12 mi (YouTube) views
+
+Desenha uma linha na diagonal de um quadrado de dez centímetros. Agora troca essa linha por uma escada de degrauzinhos. Se você esticar a escada, ela é obviamente mais comprida. Mas e se você fizer os degraus menores, e menores, e menores? Uma hora, a escada fica quase igualzinha à linha da diagonal. Então você pensa que as duas têm o mesmo tamanho. Só que cada degrau ainda anda pro lado e depois pra cima. Então, mesmo parecendo idênticas, a escada sempre vai medir vinte centímetros, e a diagonal, só uns catorze. Quanto você tinha chutado? Comenta ROTEIRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 233 · CANAL · Bolota de carvalho vira panqueca
+Original: https://www.youtube.com/shorts/6ttoFZ12JFo · @zackdfilms · 12 mi (YouTube) views
+
+Se você morder uma bolota de carvalho crua, ela vai ser amarga demais, porque é cheia de tanino. Em vez disso, tira a casca e quebra as bolotas em pedacinhos. Depois ferve até o tanino sair e a água ficar marrom-escura. Aí troca por água limpa e ferve de novo, e de novo, até a água sair clarinha. Depois seca os pedaços e mói tudo até virar farinha. Mistura leite, sal, ovos, fermento e um fiozinho de mel, e frita. Pronto: panqueca de bolota. Coragem de provar, de zero a dez? Comenta CANAL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 234 · DARK · Macarrão de frutos do mar de 30 calorias
+Original: https://www.youtube.com/shorts/eC7LM7IFzPw · @zackdfilms · 11 mi (YouTube) views
+
+Primeiro você pesca uma água-viva, das comestíveis, e corta meia xícara em cubinhos. Isso dá só onze calorias. Agora coloca meia porção de macarrão de konjac, o shirataki, por mais sete calorias. Depois pica meio pepino, que acrescenta mais sete calorias de pura crocância. Mistura um pouco de vinagre, suco de limão e uma pitada de pimenta, pra um molho de cinco calorias. Aí junta tudo, e pronto: uma tigela de macarrão de frutos do mar duvidoso, com só trinta calorias. Comeria isso ou pedia uma pizza? Comenta DARK que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 235 · ANIMADO · Gaviões que caçam em equipe
+Original: https://www.youtube.com/shorts/68QZgeWnMYo · @zackdfilms · 11 mi (YouTube) views
+
+Um gavião pousa em cima do outro, e um terceiro sobe por cima dos dois, vigiando o deserto atrás de lebres. Quando um vê uma, avisa os outros, e eles se separam no ar. A lebre é bem maior que o gavião, e um coice só pode machucar quem caça sozinho. Então um gavião pressiona a lebre por trás, enquanto os outros fecham cada rota de fuga, até ela não aguentar mais. É o gavião-asa-de-telha, que vive até aqui no Brasil. Que outro bicho você quer ver animado? Comenta ANIMADO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 236 · CURIOSO · Copo de casca de coco (com um furo esquecido)
+Original: https://www.youtube.com/shorts/2Vlq6nov9yI · @zackdfilms · 11 mi (YouTube) views
+
+Pega um coco seco e fura um dos olhinhos dele com a furadeira. Escorre toda a água. Depois serra a parte de cima, com cuidado, segurando firme, e tira a polpa de dentro. Agora serra uns anéis finos da casca que sobrou. Um anel vira o pé do copo, e um pedaço de outro vira a alça. Lixa todas as bordas, cola o pé e a alça, e passa um verniz próprio pra alimento. Pronto: um copo de coco brilhando. Hora de testar. Só que ele esqueceu de um detalhe: o furo lá do começo. Percebeu antes dele? Comenta CURIOSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 237 · SEGREDO · Faca feita de leite
+Original: https://www.youtube.com/shorts/1BQ3UepwRvE · @zackdfilms · 11 mi (YouTube) views
+
+Despeja o leite numa tigela e mistura um pouco de vinagre. Quando o leite talhar, coa a parte sólida e lava com água e álcool. Isso é a caseína, uma proteína do leite. Depois cozinha a massa até quase toda a água evaporar e aperta tudo numa forma de faca. Corta as rebarbas, prende a faca entre duas grelhas de metal e deixa secar. Quando ficar bem dura, coloca um cabo e afia a lâmina até ficar bem afiada. Pronto: uma faca de leite que corta até fruta. E até a própria caixinha de leite. Dá pra acreditar? Comenta SEGREDO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 238 · PASSO · Como funcionaria uma cidade que anda
+Original: https://www.youtube.com/shorts/gYiLlAg-B1I · @zackdfilms · 10 mi (YouTube) views
+
+Se a cidade ficasse sem água, ela ia começar a se mexer devagar. É que ela foi pensada como um inseto gigante, com tudo o que a população precisa lá dentro. Quando os recursos acabassem, ela ia andando até achar um lugar melhor. E podia se conectar com outras cidades andantes, pra trocar mercadorias e até gente. Uns arquitetos ingleses imaginaram isso de verdade, em mil novecentos e sessenta e quatro. Se a sua cidade andasse, pra onde você levaria? Comenta PASSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 239 · QUERO · Por que o sorvete 'penny lick' foi proibido
+Original: https://www.youtube.com/shorts/_-bZnz9kLxI · @zackdfilms · 10 mi (YouTube) views
+
+Depois da última lambida, o vendedor pegava o seu copinho sujo, colocava mais sorvete e entregava pro próximo cliente. Eles se chamavam "penny licks", porque custavam um centavo, e o mesmo copinho de vidro era usado de novo e de novo, quase sem lavar. Ou seja, os germes da sua saliva iam de boca em boca. Diziam que isso espalhava doenças perigosas, como a tuberculose, então eles foram proibidos em Londres em 1899, e trocados pela casquinha. Marca aqui quem divide até o sorvete com você. Comenta QUERO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 240 · VÍDEO · Como a lesma passa na lâmina sem se cortar
+Original: https://www.youtube.com/shorts/XvYePx4VcNg · @zackdfilms · 10 mi (YouTube) views
+
+Quando a lesma desliza por cima de uma lâmina de barbear, a barriga dela solta uma camada fininha de gosma, que funciona como um gel elástico. E enquanto ondas de músculo correm pela barriga, umas partes empurram pra frente e outras ficam paradas. Embaixo das partes paradas, a gosma endurece e gruda firme na lâmina, então a pele quase nem raspa no fio. E ela escorrega pro outro lado sem nenhum cortezinho. É a lesma-banana, das florestas da Califórnia. Nojento ou genial? Escolhe um e comenta VÍDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 241 · TURBINA · Trava de porta feita com um garfo
+Original: https://www.youtube.com/shorts/8JK19FOaDNM · @zackdfilms · 51 mi (YouTube) views
+
+Dá pra trancar uma porta usando só um garfo. Marca nos dentes a fundura do buraco do batente, uns quatro milímetros. Prende os dentes na morsa bem na marca e dobra em ângulo reto. Depois dobra o cabo pra frente e pra trás até ele quebrar. Encaixa os dentes dobrados no buraco do batente e fecha a porta. Agora passa o cabo pela curva do garfo, do lado de dentro, e pronto: a porta não abre mais. Só não usa em porta de saída de emergência. Salva pra próxima viagem e comenta TURBINA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 242 · QUADRO · Por que a abelha morre depois de picar
+Original: https://www.youtube.com/shorts/ukYLHNo0_mM · @zackdfilms · 116 mi (YouTube) views
+
+O ferrão arranca e leva junto parte do intestino e outros órgãos da abelha, enquanto ela tenta fugir. Isso acontece porque o ferrão tem farpas e fica preso na sua pele quando ela pica, cravado como um arpãozinho. A bolsinha de veneno que fica no ferrão continua bombeando veneno na sua pele, e dói muito. A abelha morre, e a dor que fica serve pra te manter longe da colmeia. E só a operária da abelha-melífera faz isso. Já levou picada de abelha? Conta aqui e comenta QUADRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 243 · JANELA · Vômito de baleia que vale dinheiro (âmbar-gris)
+Original: https://www.youtube.com/shorts/0gASceRnltg · @zackdfilms · 88 mi (YouTube) views
+
+Quando a cachalote come uma lula, o bico afiado da lula machuca o intestino da baleia. Pra se proteger, ela cobre esse bico com uma substância gordurosa. Um dia, isso sai no cocô e fica boiando no mar por anos. Com o tempo, endurece e ganha um cheiro doce, de terra. É o âmbar-gris, que chamam de vômito de baleia. Se achar um na praia, não tenha nojo: ele é usado em perfumes de luxo e pode valer muito dinheiro, mas em alguns países a venda é proibida. Manda pro amigo que vive na praia e comenta JANELA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 244 · CANETA · Cão militar ganha dente de titânio
+Original: https://www.youtube.com/shorts/mZ5NaDqTDs0 · @zackdfilms · 62 mi (YouTube) views
+
+Quando um cão militar quebra um dente, com ele anestesiado, o veterinário tira as partes danificadas, limpa o dente e lixa até virar um toquinho. Depois, faz um molde do dente com um material especial e manda pra um laboratório, onde um bloco de titânio vira uma capa que encaixa perfeitamente no dente. Aí a capa é colada no toquinho com um cimento odontológico especial. Quando seca, o cachorro ganha um dente novo e volta a morder normal. Você ia querer um dente de titânio? Responde aí e comenta CANETA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 245 · SOL · A escada que economiza energia
+Original: https://www.youtube.com/shorts/F4s828fAnQw · @zackdfilms · 73 mi (YouTube) views
+
+Quando você desce, uma mola presa no degrau estica e deixa ele afundar devagar. Quando você tira o pé, a mola fica travada. Cada passo fica mais macio e a energia do seu movimento fica guardada na mola. Na subida, um sensor no degrau sente a pressão do seu pé. Quando você joga o peso pro próximo degrau, a trava solta e a mola empurra o degrau de trás pra cima, e você gasta menos energia pra subir. É um protótipo da Georgia Tech com a Emory, dos Estados Unidos. Marca quem reclama de escada e comenta SOL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 246 · ORIGEM · O bagre-cuco que engana a mãe de outro peixe
+Original: https://www.youtube.com/shorts/9h2K1ny5REg · @zackdfilms · 62 mi (YouTube) views
+
+Quando esse peixe bota um ovo, o bagre aparece, come o ovo e deixa o dele no lugar. Pra proteger os filhotes, a mãe guarda todos os ovos na boca, e sem querer engole junto o ovo do bagre. Como o bagre nasce muito mais rápido, ele come os outros ovos lá dentro antes deles nascerem. Aí ele fica com a mãe, que não percebe a diferença e cria ele como filho, até ele ir embora e repetir o golpe. É o bagre-cuco, do Lago Tanganica, na África. Quer a parte dois com o cuco, o pássaro desse golpe? Comenta ORIGEM que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 247 · POLVO · Tubos cheios de água seguram a enchente
+Original: https://www.youtube.com/shorts/1vrlOzczzkA · @zackdfilms · 59 mi (YouTube) views
+
+Ele encheu um tubo comprido com água no quintal e foi colocando mais tubos até cercar a casa. Aí a enchente invadiu o bairro. As outras casas foram atingidas, mas na dele os tubos cheios d'água ficaram pesadíssimos, mais de vinte toneladas, pesados demais pra água conseguir empurrar. A enchente bateu na barreira e passou pelos lados. No fim, as casas vizinhas estavam destruídas, e a dele, seca. Salva pela água segurando a água. Essa enchente inteira eu animei com IA, sem filmar nada. Comenta POLVO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 248 · LUA · A charada dos quatro palitos
+Original: https://www.youtube.com/shorts/X4HlBBPM6l0 · @zackdfilms · 17 mi (YouTube) views
+
+Esses quatro palitos de fósforo formam um sinal de mais, e o desafio é fazer um quadrado mexendo só um. Você pode tentar colocar o da esquerda do lado do de cima, ou até deixar ele em pé na ponta do da direita, mas nada de quadrado. Então volta ele pro lugar e, dessa vez, puxa o palito de baixo só um pouquinho, sem encostar nos outros três. Agora olha bem pro meio, e você finalmente entende o truque. Quanto tempo você levou pra sacar? Responde aí e comenta LUA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 249 · VIDEO · Como a farpa sai sozinha da pele
+Original: https://www.youtube.com/shorts/yGw0nhlUtkQ · @zackdfilms · 217 mi (YouTube) views
+
+Quando entra uma farpa, a maioria das pessoas simplesmente puxa. Mas às vezes ela entra tão fundo na pele que não dá pra alcançar. Se a região inflamar, ela começa a inchar e forma pus embaixo da pele. Isso cria uma pressão em volta da farpa que pode empurrar ela pra cima, até a superfície. E, com sorte, depois de um tempo, o seu corpo consegue expulsar ela sozinho. Mas se inflamar muito, procura um médico. Acha que precisa ser animador pra fazer um vídeo desses? Não precisa. Comenta VIDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 250 · ESTILOS · Cegueira de movimento (acinetopsia)
+Original: https://www.youtube.com/shorts/rnCmPVin8wE · @zackdfilms · 13 mi (YouTube) views
+
+Se você machucasse essa parte específica do cérebro, as pessoas iam parecer estar se teletransportando na sua frente. E quando você servisse água num copo, ela ia parecer congelada enquanto o copo transbordava. Seus olhos continuam vendo o movimento, mas quando mandam isso pro cérebro, a parte machucada não processa direito e transforma o movimento numa sequência de fotos paradas. É a acinetopsia, uma condição raríssima. Atravessar a rua, nem pensar. Teletransporte: legal ou assustador? Comenta ESTILOS que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 251 · SISTEMA · Como a mutuca pica você
+Original: https://www.youtube.com/shorts/6mRR91AbxjQ · @zackdfilms · 20 mi (YouTube) views
+
+Quando a mutuca te pica, ela encosta seis ferramentas parecidas com agulhas na sua pele. Duas são lâminas que cortam feito tesoura. Outras duas têm dentinhos de serra, que sobem e descem até abrir os vasinhos de sangue. Depois, um tubo oco injeta saliva, que não deixa o corte fechar, e a ponta de esponja vai lambendo tudo. E só a fêmea pica, porque precisa de sangue pros ovos. Já levou uma picada dessas? Comenta SISTEMA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 252 · ROTEIRO · Como provar a 3ª dimensão pra um ser 2D
+Original: https://www.youtube.com/shorts/6QqiYZ45nHQ · @zackdfilms · 13 mi (YouTube) views
+
+Imagina que você enfia a mão num mundo de duas dimensões, tira o boné da menina, gira e coloca de volta com a aba pra trás. Se ela só conhece duas dimensões, ela anda pros lados, pra cima e pra baixo, mas nunca pra frente ou pra trás, porque essa é a terceira dimensão. Então ela não tem como virar o próprio boné, nem desvirar, por mais que tente. Ao fazer isso por ela, você prova que existe uma dimensão que ela nem sabia que existia. Que dimensão você acha que a gente não vê? Comenta ROTEIRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 253 · CANAL · A cobra dentro do capacete
+Original: https://www.youtube.com/shorts/EL8k1jde88k · @zackdfilms · 19 mi (YouTube) views
+
+Contam que um jogador sentiu algo se mexendo dentro do capacete, empurrando o acolchoado. Ele parou, mas a sensação sumiu e ele continuou jogando. Já fazia quase uma hora que ele usava aquele capacete, e de vez em quando sentia aquilo de novo. Então ele tirou o capacete, olhou dentro e não acreditou: era uma cobra venenosa, enrolada no acolchoado. O técnico chamou o resgate, que jogou água no capacete até ela sair. Manda pra aquele amigo que nunca confere a chuteira. Comenta CANAL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 254 · DARK · Como os pontos fecham um corte
+Original: https://www.youtube.com/shorts/ttuKeS5k4Uo · @zackdfilms · 256 mi (YouTube) views
+
+Quando você leva pontos, o médico passa uma agulha com linha pelo corte e puxa firme, pra fechar a pele. Com as bordas presas uma na outra, o machucado incha, porque células novas começam a consertar o tecido. Aí surgem vasinhos de sangue pra alimentar a área, e o colágeno vai preenchendo o corte e formando pele nova. Em uma ou duas semanas, os pontos são tirados, e a cicatriz continua se ajeitando. Corte fundo é com médico, viu? Salva pra lembrar disso. Comenta DARK que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 255 · ANIMADO · Como o cachorro bebe água
+Original: https://www.youtube.com/shorts/1hkk0RdPrx0 · @zackdfilms · 40 mi (YouTube) views
+
+Se o cachorro tentasse beber água como a gente, ela ia escorrer toda pra fora da boca, porque ele não consegue fechar as bochechas até o fim. Então a língua dele desce, encosta na água e dobra pra trás, em formato de concha. Quando ela sobe rápido, a pancada e essa curva fazem a água subir numa coluna. Aí ele morde essa coluna no ar, pega a água e engole. Ou seja, o seu cachorro meio que come a água, em vez de beber. Repara no seu da próxima vez. Comenta ANIMADO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 256 · CURIOSO · Como funciona a língua do tamanduá
+Original: https://www.youtube.com/shorts/KwmgCMNVK0I · @zackdfilms · 59 mi (YouTube) views
+
+A língua do tamanduá-bandeira é tão comprida, uns sessenta centímetros, que entra fundo no formigueiro. Lá dentro, ela vai passando pelos túneis atrás das formigas. Aí ela entra e sai muito rápido, até cento e cinquenta vezes por minuto, e as formigas ficam grudadas. Isso porque a língua é coberta de uma saliva bem pegajosa. Depois, ele recolhe a língua pra dentro da boca e engole tudo, sem nem ter dentes. Você sabia que esse bicho vive aqui no Brasil? Comenta CURIOSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 257 · SEGREDO · O bicho que faz o braço crescer de novo (estrela-do-mar)
+Original: https://www.youtube.com/shorts/2CzGtgzXQ_A · @zackdfilms · 84 mi (YouTube) views
+
+Se você perde um braço, o médico fecha o machucado e você provavelmente fica sem ele pro resto da vida. E isso vale pra quase todos os animais, mas a estrela-do-mar faz diferente. Quando ela perde um braço, o machucado fecha rápido, e células especiais correm pro local. Elas crescem e viram nervos, músculos e pele novos. E depois de alguns meses, ela tem um braço novinho, funcionando como antes. Qual parte do corpo você queria que crescesse de novo? Comenta SEGREDO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 258 · PASSO · Como a formiga-de-fogo pica de verdade
+Original: https://www.youtube.com/shorts/SIl7OK4Bga4 · @zackdfilms · 78 mi (YouTube) views
+
+Quando a formiga-de-fogo te ataca, ela agarra a sua pele com as mandíbulas, mas não são elas que doem. Ela usa as mandíbulas só pra se segurar, aí curva o corpo e te espeta com o ferrão. E como ela está bem presa, consegue picar várias vezes no mesmo lugar. Cada picada injeta veneno, e é isso que causa aquela dor ardida. Aqui no Brasil ela tem outro nome: lava-pés. Já pisou num formigueiro desses? Comenta PASSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 259 · QUERO · A jangada viva das formigas na enchente
+Original: https://www.youtube.com/shorts/rz_IpdnNJJM · @zackdfilms · 60 mi (YouTube) views
+
+Se o formigueiro alaga, as operárias correm pra pegar a rainha e as larvas primeiro. Depois, elas se agarram umas nas outras e formam uma jangada viva, que boia na água. A rainha fica no meio, protegida, e até as larvas ajudam a jangada a flutuar. As formigas de baixo vão se revezando pra ninguém afundar, até chegar num lugar mais alto, com a colônia inteira junta. Primeiro a picada, agora a enchente: é a parte dois das formigas. Quer a parte três? Comenta QUERO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 260 · VÍDEO · Por que George Washington nunca sorria
+Original: https://www.youtube.com/shorts/aF5mx3sFXmw · @zackdfilms · 98 mi (YouTube) views
+
+Os dentes do George Washington infeccionaram e foram caindo, e quando ele virou presidente, só tinha sobrado um, que depois também foi arrancado. A dentadura dele não era de madeira, como muita gente pensa. Era feita de marfim, dentes de animais e até de outras pessoas, mas mal encaixava e machucava. Ele tinha dificuldade pra falar e evitava sorrir, por isso aparece tão sério nos retratos. Marca aquele amigo que nunca sorri nas fotos. Comenta VÍDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 261 · TURBINA · Como funciona a armadilha de lagosta
+Original: https://www.youtube.com/shorts/fYJyVl6gcKI · @zackdfilms · 40 mi (YouTube) views
+
+Quando a lagosta entra na armadilha, ela come a isca primeiro e só depois procura a saída. Mas, quando passa pela segunda abertura, a rede fica cada vez mais inclinada e empurra ela pra frente, até a segunda parte, onde não tem saída. Agora, se a lagosta for pequena, ela escapa pelos buraquinhos da lateral. E se a armadilha se perder no mar com lagostas dentro, os anéis do painel lateral se desfazem com o tempo e elas fogem. Você sabia dessa saída secreta? Comenta TURBINA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 262 · QUADRO · Por que os esquilos plantam carvalhos
+Original: https://www.youtube.com/shorts/iCAt9aNEMVE · @zackdfilms · 26 mi (YouTube) views
+
+Quando uma bolota cai do carvalho, o esquilo pega e sai correndo. Algumas são docinhas, então ele come na hora. Mas outras têm uma substância dentro que deixa o gosto amargo, e essas ele enterra pra depois. Só que ele enterra milhares dessas bolotas amargas todo ano e não lembra de todas. Então, meses depois, as bolotas esquecidas começam a brotar, espalhando carvalhos pra lugares novos e começando tudo de novo. O esquilo planta floresta sem querer. Marca aquele amigo esquecido e comenta QUADRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 263 · JANELA · Por que o sal faz mal à lesma
+Original: https://www.youtube.com/shorts/nejs3xdNZOM · @zackdfilms · 37 mi (YouTube) views
+
+Se você joga sal numa lesma, a parte de fora fica muito mais salgada que a de dentro. Então a água sai do corpo dela pra tentar diluir esse sal. Enquanto isso, a lesma solta um monte de muco pra tentar se proteger. Só que fazer todo esse muco manda ainda mais água pro sal. E, sem líquido suficiente, ela começa a encolher até murchar de vez. Por isso, nunca faça isso com elas. Salva pra mostrar pra criançada e comenta JANELA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 264 · CANETA · Por que o urso come só partes do salmão
+Original: https://www.youtube.com/shorts/RM7LqswTZRM · @zackdfilms · 40 mi (YouTube) views
+
+O urso arranca e come só a pele de alguns peixes e só a cabeça de outros, depois joga o resto fora e vai caçar mais. Isso acontece quando o rio está cheio de salmão e fica fácil pegar. É que a carne tem bem menos gordura que a pele, o cérebro e as ovas, e digerir as espinhas gasta tempo e energia. Então ele come só as partes mais gordas, cheias de calorias e fáceis de digerir. E o resto não se perde: vira comida pra aves e outros peixes. Você seria desses que só come a pele? Comenta CANETA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 265 · SOL · Como usar o lava-olhos de emergência
+Original: https://www.youtube.com/shorts/Q6Lreosjz0g · @zackdfilms · 82 mi (YouTube) views
+
+Se cair produto químico no olho, segura as pálpebras abertas e se inclina sobre o lava-olhos, deixando a água limpa bater nos dois olhos ao mesmo tempo. Enquanto isso, olha pra cima, pra baixo, pra esquerda e pra direita. Isso tira os químicos antes que eles causem um estrago sério. Só que alguns são tão fortes que podem cegar, mesmo se você lavar quase tudo. Por isso, continua lavando por pelo menos 15 minutos e depois procura um médico. Manda pra quem trabalha em laboratório e comenta SOL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 266 · ORIGEM · Como fazer uma lança de pesca de 4 pontas
+Original: https://www.youtube.com/shorts/QSoOu5Pi8Zg · @zackdfilms · 22 mi (YouTube) · 14,2 mi (TikTok) views
+
+Bate a faca na ponta do galho pra rachar a madeira e faz uma segunda rachadura, formando um X. Depois, afia cada ponta e empurra um graveto pequeno pra dentro da fenda, até o fundo. Faz a mesma coisa do outro lado e amarra um cordão logo abaixo. Enrola bem apertado e passa o cordão em volta dos gravetos, prendendo tudo no lugar. Pronto: quando você mira num peixe, as quatro pontas abertas cobrem uma área bem maior. Só toma cuidado com a faca. Você teria paciência pra fazer essa? Comenta ORIGEM que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 267 · POLVO · A formiga que se lança com a mandíbula
+Original: https://www.youtube.com/shorts/HC4-katIFCU · @zackdfilms · 40 mi (YouTube) views
+
+Quando essa formiga cai no buraco de areia, quase sempre tem uma formiga-leão escondida no fundo. E, quando ela tenta subir, a parede desmorona sob as patinhas, escorregando pra perto do predador. Mas aí ela abaixa as mandíbulas gigantes e encosta no chão. Elas ficam tensas como uma mola armada e fecham numa velocidade absurda. O impacto é tão forte que lança a formiga direto pro alto. E, se o pulo for alto o bastante, ela sai voando do buraco. Qual bicho eu explico no próximo? Comenta POLVO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 268 · LUA · Por que apicultores cochicham com as abelhas
+Original: https://www.youtube.com/shorts/RnBawK-TQIc · @zackdfilms · 26 mi (YouTube) views
+
+Pela tradição, quando alguém da casa morria, o apicultor batia de leve na colmeia e sussurrava lá dentro o nome da pessoa. Alguns cobriam a colmeia com um pano preto, outros viravam ela de frente pro cortejo. Já no casamento, os noivos se apresentavam pras abelhas, amarravam um pano colorido na colmeia e deixavam um pedaço de bolo. Isso dura séculos, porque acreditavam que, se as abelhas não ficassem sabendo das novidades, paravam de fazer mel. Esse vídeo eu fiz com IA, sem aparecer. Comenta LUA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 269 · VIDEO · Como fatiar a banana sem descascar
+Original: https://www.youtube.com/shorts/0Cuw9iYYe68 · @zackdfilms · 25 mi (YouTube) views
+
+Enfia uma agulha na banana por uma das quinas da casca, tomando cuidado pra não furar o outro lado. Depois, gira a agulha de um lado pro outro, lá dentro, e puxa ela pra fora. Vai fazendo isso a banana toda, um furinho a cada centímetro e pouco. Agora, se você virar, ela parece uma banana normal. Mas, quando descasca, as fatias aparecem, como se ela já viesse cortada por mágica. Testa aí e me conta se deu certo. Comenta VIDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 270 · ESTILOS · Por que o corvo toma banho de formiga
+Original: https://www.youtube.com/shorts/oYRpEYVAjoA · @zackdfilms · 21 mi (YouTube) views
+
+O corvo pousa num formigueiro e abre as asas, como se estivesse tomando sol. Só que as formigas entendem isso como um ataque, sobem no corpo dele e começam a borrifar ácido nas penas. Alguns especialistas acham que isso mata os parasitas que vivem ali, e outros acham que trata fungos na pele da ave, deixando ela limpa e saudável com um banho de formiga viva. Mas tem quem diga que ele faz isso só porque curte a sensação. Acha que dá pra fazer um desses sem saber desenhar? Dá sim. Comenta ESTILOS que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 271 · SISTEMA · Como o cinto de segurança trava na batida
+Original: https://www.youtube.com/shorts/ehXAyMXLsGw · @zackdfilms · 11 mi (YouTube) views
+
+Se você se inclina devagar pra frente, um carretel aqui dentro gira e o cinto vai saindo pra você conseguir se mexer. Mas se o seu corpo é jogado pra frente numa batida, esse carretel gira muito mais rápido. Aí ele empurra duas pecinhas de metal pra fora, que travam nos dentes da peça e param o carretel na hora. Agora o cinto não estica mais, e segura você no banco. Manda pra quem não usa cinto no banco de trás e comenta SISTEMA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 272 · ROTEIRO · O truque pra ganhar no jogo da velha
+Original: https://www.youtube.com/shorts/6yio-rTaTsg · @zackdfilms · 34 mi (YouTube) views
+
+Se você começa no quadrado do meio e o outro escolhe um canto, vocês dois vão ficar só bloqueando um ao outro, e sempre vai dar velha. Mas se ele escolher um quadrado do lado, você pode jogar logo acima ou abaixo da sua primeira marca. E mesmo que ele bloqueie uma linha, você usa o quadrado do canto pra criar uma segunda chance de vitória. Então, quando ele bloquear essa linha, você ainda ganha na próxima jogada. Desafia alguém hoje e vê se ele percebe. Comenta ROTEIRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 273 · CANAL · O tamanho de uma gota com toda a água da Terra
+Original: https://www.youtube.com/shorts/3llP4FhNvJA · @zackdfilms · 18 mi (YouTube) views
+
+Se você sugasse toda a água da Terra pra dentro de um aspirador gigante e espremesse tudo numa gota só, de que tamanho ela seria? Bom, a água cobre cerca de setenta por cento da superfície do planeta. Mas, apesar de parecer muita coisa, ela tá espalhada numa camada bem fininha. Então, se você ficasse do lado dessa gota, ela subiria mais de mil quilômetros, passando até da Estação Espacial. Mas, vista do espaço, seria só uma bolinha em cima da Terra. Você imaginava maior ou menor? Comenta CANAL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 274 · DARK · Como a cobra troca as presas
+Original: https://www.youtube.com/shorts/wQx1HB5PWD8 · @zackdfilms · 30 mi (YouTube) views
+
+Quando uma cobra quebra uma presa, o toquinho que sobrou vai sendo absorvido, enquanto uma presa nova cresce logo atrás dele. Aí o canal do veneno, que alimentava a presa velha, se divide em dois e começa a alimentar a nova, até que a velha fica mole e cai. Então a nova vira a presa de trabalho, enquanto, atrás dela, a próxima já está se formando. Ou seja: a cobra nunca fica sem mordida. Esse vídeo eu fiz com IA, sem filmar nenhuma cobra. Comenta DARK que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 275 · ANIMADO · Como funciona a língua do beija-flor
+Original: https://www.youtube.com/shorts/DnmsAeGXDJ8 · @zackdfilms · 14 mi (YouTube) views
+
+Se o beija-flor usasse a língua como um canudinho, o néctar ia demorar demais pra chegar na boca dele. Em vez disso, quando a língua sai do bico, a pontinha é espremida e fica achatada, guardando energia como uma mola apertada. E, no instante em que ela encosta no néctar, se abre de uma vez, puxando o líquido pra dentro de sulquinhos minúsculos, como uma bomba embutida. Já mostrei a língua do tamanduá. Quer a do camaleão no próximo? Comenta ANIMADO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 276 · CURIOSO · Por que os bichos têm olhos em lugares diferentes
+Original: https://www.youtube.com/shorts/kiyIcauXIdc · @zackdfilms · 16 mi (YouTube) views
+
+Se os seus olhos ficassem dos lados da cabeça, você ia jogar videogame e, ao mesmo tempo, ver o seu amigo roubando o seu salgadinho. As cabras têm olhos assim, e enxergam bem mais em volta pra fugir de predador. Mas, pra pegar sua pelúcia, ficaria difícil saber a distância. Com os olhos pra frente, cada um vê a pelúcia de um ângulo um pouquinho diferente, e o cérebro junta as duas imagens pra calcular a distância. É assim que o gato sabe onde pular. Sabia dessa? Comenta CURIOSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 277 · SEGREDO · Como especialistas ganham no pedra, papel e tesoura
+Original: https://www.youtube.com/shorts/7_RM_cycm2s · @zackdfilms · 28 mi (YouTube) views
+
+Faz uma tesoura rapidinho com a mão, e essa imagem fica na cabeça do seu adversário. Aí ele tende a jogar tesoura sem nem perceber, e você joga pedra e ganha. Agora, se você reparar que o braço dele tá girando enquanto o cotovelo vai pro lado, isso dá espaço pra mão abrir, então ele provavelmente vai jogar papel. E se a mão dele meio que aperta e sobe, é bem provável que venha pedra. Marca aquele amigo que sempre ganha de você nesse jogo e comenta SEGREDO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 278 · PASSO · Ele fez uma árvore dar 40 tipos de fruta
+Original: https://www.youtube.com/shorts/eD4tv9bdCTg · @zackdfilms · 39 mi (YouTube) · 1,2 mi (TikTok) views
+
+Ele abriu um corte num galho de uma ameixeira e encaixou um brotinho dentro dele. Só que esse broto veio de um pessegueiro. E, como as duas árvores são parentes, o broto começou a crescer como se fosse parte da ameixeira. Aí ele continuou fazendo isso, colocando galhos de amêndoa, cereja e outras frutas. E, como todos os galhos dividiam as mesmas raízes, cresceram juntos, até ele ter quarenta tipos de fruta numa árvore só. Qual fruta você colocaria na sua? Comenta PASSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 279 · QUERO · Por que a Torre Eiffel cresce no verão
+Original: https://www.youtube.com/shorts/_3GyEyTJ8gU · @zackdfilms · 14 mi (YouTube) views
+
+E se você voasse até a Torre Eiffel na altura exata do topo? No inverno, daria pra encostar a mão na pontinha dela ao passar. Mas, se você tentasse de novo no meio do verão, na mesma altura, a ponta ia raspar embaixo do seu avião. Isso porque o sol esquenta o ferro, que dilata, e a torre chega a crescer uns quinze centímetros. Ou seja, o mesmíssimo voo seria tranquilo no inverno e perigoso no verão. Manda pra quem sonha em conhecer Paris e comenta QUERO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 280 · VÍDEO · Como funciona a borracha de apagar
+Original: https://www.youtube.com/shorts/UJNXupZou94 · @zackdfilms · 16 mi (YouTube) views
+
+Quando você escreve, pedacinhos minúsculos de grafite saem do lápis e ficam presos entre as fibras ásperas do papel. Aí, quando você esfrega a borracha em cima, ela é macia e entra nos sulquinhos do papel. E, como ela gruda mais que o papel, o grafite prefere ficar nela. Conforme você esfrega, ela vai esfarelando e leva o grafite junto. Mas, se você não tiver borracha, dá pra usar um miolo de pão, que faz basicamente a mesma coisa. Você já apagou com pão? Comenta VÍDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 281 · TURBINA · O elevador que nunca para (paternoster) é seguro?
+Original: https://www.youtube.com/shorts/V93a8gUK_kE · @zackdfilms · 41 mi (YouTube) views
+
+Se você tropeçasse ao entrar num elevador paternoster, aquele que nunca para, ia achar que seria esmagado entre os andares ou que cairia no poço. Mas a maioria deles tem abas móveis entre a borda da cabine e o piso do andar. Então, se você ficasse preso, as abas cederiam e você sairia em segurança. E os painéis entre uma cabine e outra impedem que você escorregue pelos vãos. Só que hoje as regras são mais rígidas, e quase nenhum país deixa construir um novo. Você entraria nele? Comenta TURBINA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 282 · QUADRO · Como cortar o bolo pra ele não ressecar
+Original: https://www.youtube.com/shorts/kE8LpSbUt9g · @zackdfilms · 20 mi (YouTube) views
+
+Corta uma fatia comprida e depois outra bem do lado. Agora puxa esse pedaço do meio pra fora e come. E, em vez de deixar um buracão aberto, é só empurrar as duas metades do bolo de volta. Isso encosta as partes macias de dentro uma na outra e bloqueia o ar, que é o que resseca o bolo. E quando quiser outro pedaço, é só cortar outra faixa do meio. Assim as bordas cortadas ficam macias por mais tempo, em vez de secar. Salva pro próximo aniversário e comenta QUADRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 283 · JANELA · Por que muitos trens têm 3 luzes na frente
+Original: https://www.youtube.com/shorts/ciJer_V_O8w · @zackdfilms · 13 mi (YouTube) views
+
+Se um trem tivesse uma luz só, o brilho quase não ia parecer mudar. Como o seu olho usa formas que crescem pra calcular o que está chegando, você ia achar que ele estava lento e longe, quando na verdade vinha rápido até você. Por isso muitos trens têm um farol pra iluminar a linha e mais duas luzes menores, baixas e afastadas. Juntas, elas formam um triângulo que vai abrindo conforme o trem chega perto. Aí você percebe a velocidade de verdade. E nunca fique nos trilhos. Sabia dessa? Comenta JANELA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 284 · CANETA · Como partir uma maçã ao meio só com as mãos
+Original: https://www.youtube.com/shorts/SOzehKL4Lv8 · @zackdfilms · 12 mi (YouTube) views
+
+Torce e tira o cabinho da maçã. Depois afunda a base dos dois polegares no buraquinho onde ficava o cabo. Agora fecha os dedos bem firmes em volta da maçã e aperta com força. Segura essa pressão e gira os polegares pra fora. Assim os dedos apertam a maçã pelos lados enquanto os polegares forçam o topo a abrir. Conforme você aumenta a força, surge uma rachadinha no buraco do cabo, e a maçã parte ao meio. Precisa de um pouco de força, mas funciona. Tenta aí e me conta se conseguiu. Comenta CANETA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 285 · SOL · Como plantar um abacaxi a partir da coroa
+Original: https://www.youtube.com/shorts/I7BgzThFyXI · @zackdfilms · 14 mi (YouTube) · 6,9 mi (TikTok) views
+
+Corta a coroa do abacaxi e tira toda a polpa, deixando só o miolo duro e as folhas. Depois deixa essa coroa num lugar fresco e seco. Passados alguns dias, coloca ela num vaso com terra e põe só a água necessária pra manter a terra úmida. Aí deixa o vaso perto de uma luz forte, mas indireta. Com o tempo, ela vai crescendo devagar, e em cerca de dois anos vira um pé de abacaxi com fruta inteira, pronta pra comer e pra plantar tudo de novo. Você teria paciência de esperar dois anos? Comenta SOL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 286 · ORIGEM · Por que o salsicha tem esse corpo (cão-texugo)
+Original: https://www.youtube.com/shorts/HEwizEKiHJk · @zackdfilms · 29 mi (YouTube) views
+
+Sabe por que o salsicha tem esse corpo? O nome dele, dachshund, quer dizer "cão-texugo" em alemão. Ele tinha pernas curtas, bem junto do corpo pequeno, pra conseguir se espremer dentro da toca do texugo. E tinha patas da frente fortes, que ajudavam a cavar. As costelas eram longas e fundas, protegendo os órgãos de raízes e pedras pontudas. E, pra um cachorro pequeno, os dentes eram grandes, então quando achava um texugo, ele conseguia segurar firme. Marca alguém que tem um salsicha e comenta ORIGEM que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 287 · POLVO · A moreia tem uma segunda mandíbula na garganta
+Original: https://www.youtube.com/shorts/CQXRzLX6aXk · @zackdfilms · 10 mi (YouTube) views
+
+Quando a moreia pega o peixe, uma segunda mandíbula no fundo da garganta dispara pra frente. Ela crava os dentes afiados na presa e puxa pra trás, enquanto a mandíbula da frente solta. Isso arrasta a comida até o estômago em poucos segundos. É que a moreia é comprida e fina, pra caber em buracos pequenos. Só que isso também deixa a cabeça estreita, sem espaço pra fazer a sucção e engolir. Então ela desenvolveu essa mandíbula extra. Esse vídeo eu fiz com IA, sem mergulhar. Comenta POLVO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 288 · LUA · Como os marinheiros romanos bebiam água do mar
+Original: https://www.youtube.com/shorts/WBJFgmzE35E · @zackdfilms · 13 mi (YouTube) · 2,3 mi (TikTok) views
+
+Relatos antigos contam que, pra não morrer de sede no mar, os marinheiros pegavam água do mar, colocavam num pote de bronze e ferviam no fogo. Com isso, o sal ficava no fundo do pote, enquanto o vapor subia até uma esponja pendurada em cima, que absorvia tudo. Quando esfriava, esse vapor virava líquido de novo. Aí era só espremer a esponja, e saía água doce pra beber. Foi assim que os marinheiros romanos conseguiam sobreviver em alto-mar. Quer mais truques de sobrevivência antigos? Comenta LUA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 289 · VIDEO · Como montar um círculo com batatinhas de tubo
+Original: https://www.youtube.com/shorts/iCQH3kyiqnU · @zackdfilms · 15 mi (YouTube) views
+
+Se você empilha essas batatinhas de tubo uma em cima da outra, todas viradas pro mesmo lado, cada uma empurra pra baixo e segura as de baixo no lugar. E, como elas são curvas, a pilha começa a entortar pra cima. O peso de cada uma aperta a da frente, e isso cria atrito suficiente pra nenhuma escorregar. Conforme você coloca mais, as laterais continuam curvando. Aí é só apoiar as últimas em cima e fechar o círculo perfeito. E pra fazer um vídeo assim, você nem precisa saber animar. Comenta VIDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+## Reel 290 · ESTILOS · Como as abelhas japonesas vencem a vespa gigante
+Original: https://www.youtube.com/shorts/JPNwr1dkkoE · @zackdfilms · 16 mi (YouTube) views
+
+Quando a vespa gigante invade a colmeia, centenas de abelhas japonesas avançam de uma vez, até a vespa ficar coberta por camadas de abelhas. Aí elas começam a zumbir, vibrando os músculos das asas sem soltar a vespa. Esse movimento gera calor muito rápido e faz a temperatura dentro da bola subir pra uns quarenta e seis graus. Em poucos minutos, a vespa superaquece e fica sem ar, presa num cobertor de abelhas. Time das abelhas ou da vespa? Comenta ESTILOS que eu te mando no direct onde aprender a fazer os seus vídeos animados.

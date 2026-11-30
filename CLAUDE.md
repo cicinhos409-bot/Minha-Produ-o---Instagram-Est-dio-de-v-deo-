@@ -271,8 +271,78 @@ Só estas 20 disparam a DM. Todo roteiro/legenda deve usar UMA delas no CTA ("Co
 | 218 | Como achar coisas pequenas no chão (orig. @zackdfilms) | PASSO |
 | 219 | Dá pra viver para sempre? (orig. @kurzgesagt) | QUERO |
 | 220 | Os livros que se mexem (lenticular) (orig. @zackdfilms) | VÍDEO |
+| 221 | Como o caça pousa no porta-aviões (orig. @zackdfilms) | TURBINA |
+| 222 | A máquina de filme de 1800 (mutoscópio) (orig. @zackdfilms) | QUADRO |
+| 223 | O despertador de água de Platão (orig. @zackdfilms) | JANELA |
+| 224 | Como nasceu o Senhor Cabeça de Batata (TROCA) (orig. @zackdfilms) | CANETA |
+| 225 | Ele pinta bichinhos em chiclete na calçada (TROCA) (orig. @zackdfilms) | SOL |
+| 226 | A tinta feita da fumaça do caminhão (TROCA) (orig. @zackdfilms) | ORIGEM |
+| 227 | A armadilha de escada dos corvos (TROCA) (orig. @zackdfilms) | POLVO |
+| 228 | Por que a tartaruga-de-couro chora (TROCA) (orig. @zackdfilms) | LUA |
+| 229 | O bichinho que some num piscar (colêmbolo) (orig. @zackdfilms) | VIDEO |
+| 230 | A camisa branca com um ponto preto (orig. @zackdfilms) | ESTILOS |
+| 231 | Por que deixar a aranha de casa em paz (orig. @zackdfilms) | SISTEMA |
+| 232 | O paradoxo da escada (orig. @zackdfilms) | ROTEIRO |
+| 233 | Bolota de carvalho vira panqueca (orig. @zackdfilms) | CANAL |
+| 234 | Macarrão de frutos do mar de 30 calorias (orig. @zackdfilms) | DARK |
+| 235 | Gaviões que caçam em equipe (orig. @zackdfilms) | ANIMADO |
+| 236 | Copo de casca de coco (com um furo esquecido) (orig. @zackdfilms) | CURIOSO |
+| 237 | Faca feita de leite (orig. @zackdfilms) | SEGREDO |
+| 238 | Como funcionaria uma cidade que anda (orig. @zackdfilms) | PASSO |
+| 239 | Por que o sorvete 'penny lick' foi proibido (orig. @zackdfilms) | QUERO |
+| 240 | Como a lesma passa na lâmina sem se cortar (orig. @zackdfilms) | VÍDEO |
+| 241 | Trava de porta feita com um garfo (orig. @zackdfilms) | TURBINA |
+| 242 | Por que a abelha morre depois de picar (orig. @zackdfilms) | QUADRO |
+| 243 | Vômito de baleia que vale dinheiro (âmbar-gris) (orig. @zackdfilms) | JANELA |
+| 244 | Cão militar ganha dente de titânio (orig. @zackdfilms) | CANETA |
+| 245 | A escada que economiza energia (orig. @zackdfilms) | SOL |
+| 246 | O bagre-cuco que engana a mãe de outro peixe (orig. @zackdfilms) | ORIGEM |
+| 247 | Tubos cheios de água seguram a enchente (orig. @zackdfilms) | POLVO |
+| 248 | A charada dos quatro palitos (orig. @zackdfilms) | LUA |
+| 249 | Como a farpa sai sozinha da pele (orig. @zackdfilms) | VIDEO |
+| 250 | Cegueira de movimento (acinetopsia) (orig. @zackdfilms) | ESTILOS |
+| 251 | Como a mutuca pica você (orig. @zackdfilms) | SISTEMA |
+| 252 | Como provar a 3ª dimensão pra um ser 2D (orig. @zackdfilms) | ROTEIRO |
+| 253 | A cobra dentro do capacete (orig. @zackdfilms) | CANAL |
+| 254 | Como os pontos fecham um corte (orig. @zackdfilms) | DARK |
+| 255 | Como o cachorro bebe água (orig. @zackdfilms) | ANIMADO |
+| 256 | Como funciona a língua do tamanduá (orig. @zackdfilms) | CURIOSO |
+| 257 | O bicho que faz o braço crescer de novo (estrela-do-mar) (orig. @zackdfilms) | SEGREDO |
+| 258 | Como a formiga-de-fogo pica de verdade (orig. @zackdfilms) | PASSO |
+| 259 | A jangada viva das formigas na enchente (orig. @zackdfilms) | QUERO |
+| 260 | Por que George Washington nunca sorria (orig. @zackdfilms) | VÍDEO |
+| 261 | Como funciona a armadilha de lagosta (orig. @zackdfilms) | TURBINA |
+| 262 | Por que os esquilos plantam carvalhos (orig. @zackdfilms) | QUADRO |
+| 263 | Por que o sal faz mal à lesma (orig. @zackdfilms) | JANELA |
+| 264 | Por que o urso come só partes do salmão (orig. @zackdfilms) | CANETA |
+| 265 | Como usar o lava-olhos de emergência (orig. @zackdfilms) | SOL |
+| 266 | Como fazer uma lança de pesca de 4 pontas (orig. @zackdfilms) | ORIGEM |
+| 267 | A formiga que se lança com a mandíbula (orig. @zackdfilms) | POLVO |
+| 268 | Por que apicultores cochicham com as abelhas (orig. @zackdfilms) | LUA |
+| 269 | Como fatiar a banana sem descascar (orig. @zackdfilms) | VIDEO |
+| 270 | Por que o corvo toma banho de formiga (orig. @zackdfilms) | ESTILOS |
+| 271 | Como o cinto de segurança trava na batida (orig. @zackdfilms) | SISTEMA |
+| 272 | O truque pra ganhar no jogo da velha (orig. @zackdfilms) | ROTEIRO |
+| 273 | O tamanho de uma gota com toda a água da Terra (orig. @zackdfilms) | CANAL |
+| 274 | Como a cobra troca as presas (orig. @zackdfilms) | DARK |
+| 275 | Como funciona a língua do beija-flor (orig. @zackdfilms) | ANIMADO |
+| 276 | Por que os bichos têm olhos em lugares diferentes (orig. @zackdfilms) | CURIOSO |
+| 277 | Como especialistas ganham no pedra, papel e tesoura (orig. @zackdfilms) | SEGREDO |
+| 278 | Ele fez uma árvore dar 40 tipos de fruta (orig. @zackdfilms) | PASSO |
+| 279 | Por que a Torre Eiffel cresce no verão (orig. @zackdfilms) | QUERO |
+| 280 | Como funciona a borracha de apagar (orig. @zackdfilms) | VÍDEO |
+| 281 | O elevador que nunca para (paternoster) é seguro? (orig. @zackdfilms) | TURBINA |
+| 282 | Como cortar o bolo pra ele não ressecar (orig. @zackdfilms) | QUADRO |
+| 283 | Por que muitos trens têm 3 luzes na frente (orig. @zackdfilms) | JANELA |
+| 284 | Como partir uma maçã ao meio só com as mãos (orig. @zackdfilms) | CANETA |
+| 285 | Como plantar um abacaxi a partir da coroa (orig. @zackdfilms) | SOL |
+| 286 | Por que o salsicha tem esse corpo (cão-texugo) (orig. @zackdfilms) | ORIGEM |
+| 287 | A moreia tem uma segunda mandíbula na garganta (orig. @zackdfilms) | POLVO |
+| 288 | Como os marinheiros romanos bebiam água do mar (orig. @zackdfilms) | LUA |
+| 289 | Como montar um círculo com batatinhas de tubo (orig. @zackdfilms) | VIDEO |
+| 290 | Como as abelhas japonesas vencem a vespa gigante (orig. @zackdfilms) | ESTILOS |
 
-Roteiros completos em `roteiros.md`. Descrição dos Reels = SÓ a CTA de `cta.md` (sem título e SEM hashtags). Rodadas 1 (Reels 01–20), 2 (21–40) e 3 (41–60), com roteiros e CTAs em `roteiros.md`/`cta.md`, usam as 20 palavras na mesma ordem. Rodada 4 (61–80): formato "Construa do zero" com gancho de duplo sentido ("Se você X, você não tem Y. Tem Z."), até 40 s (~95–105 palavras). Rodada 5 (81–100): mesmo formato "Construa do zero". Rodada 6 (101–120): nova estratégia — roteiros modelados em virais gringos de animação 3D/2D com +1 mi de views (pesquisa em `pesquisa-gringos.md`; formatos "E se…", "Como funciona", "O que acontece no seu corpo" e história real). Rodada 7 (121–128): versões brasileiras de virais gringos (transcrição do original adaptada, ~1 min, ~190–210 palavras). Rodada 8 (129–140): clones dos Reels do Garimpo com cena mundo3d (pedidos em `pedidos-rodada8.md`). A partir da Rodada 8, todo roteiro segue a seção "Fórmula de copy = a do viral de referência" abaixo (desde a Rodada 9: só acima de 3 mi). Rodada 9 (141–160): 20 clones de virais acima de 3 mi (pedidos em `pedidos-rodada9.md`). Rodada 9 completa (141–160). Rodada 10 completa (161–180): garimpo em `pesquisa-gringos.md`, pedidos em `pedidos-rodada10.md`. Rodada 11 completa (181–200, postados em 29/11; pedidos em `pedidos-rodada11.md`); Rodada 12 (201–220, agendados para 30/11; pedidos em `pedidos-rodada12.md`); o próximo Reel (221) usa TURBINA. Rodadas 11–13 (181–240): 60 Reels de virais > 10 mi para 29/11, 30/11 e 01/12 (20 por dia); garimpo de ~150 Reels em `pesquisa-gringos.md`.
+Roteiros completos em `roteiros.md`. Descrição dos Reels = SÓ a CTA de `cta.md` (sem título e SEM hashtags). Rodadas 1 (Reels 01–20), 2 (21–40) e 3 (41–60), com roteiros e CTAs em `roteiros.md`/`cta.md`, usam as 20 palavras na mesma ordem. Rodada 4 (61–80): formato "Construa do zero" com gancho de duplo sentido ("Se você X, você não tem Y. Tem Z."), até 40 s (~95–105 palavras). Rodada 5 (81–100): mesmo formato "Construa do zero". Rodada 6 (101–120): nova estratégia — roteiros modelados em virais gringos de animação 3D/2D com +1 mi de views (pesquisa em `pesquisa-gringos.md`; formatos "E se…", "Como funciona", "O que acontece no seu corpo" e história real). Rodada 7 (121–128): versões brasileiras de virais gringos (transcrição do original adaptada, ~1 min, ~190–210 palavras). Rodada 8 (129–140): clones dos Reels do Garimpo com cena mundo3d (pedidos em `pedidos-rodada8.md`). A partir da Rodada 8, todo roteiro segue a seção "Fórmula de copy = a do viral de referência" abaixo (desde a Rodada 9: só acima de 3 mi). Rodada 9 (141–160): 20 clones de virais acima de 3 mi (pedidos em `pedidos-rodada9.md`). Rodada 9 completa (141–160). Rodada 10 completa (161–180): garimpo em `pesquisa-gringos.md`, pedidos em `pedidos-rodada10.md`. Rodada 11 completa (181–200, postados em 29/11; pedidos em `pedidos-rodada11.md`); Rodada 12 (201–220, agendados para 30/11; pedidos em `pedidos-rodada12.md`); Rodada 13 (221–290, 30/11; pedidos em `pedidos-rodada13.md`; narração Gemini Charon porque ElevenLabs/Cartesia/MiniMax ficaram sem crédito; agendados de 01/12 a 04/12, 07:00 + 50 min); o próximo Reel (291) usa SISTEMA. Rodadas 11–13 (181–240): 60 Reels de virais > 10 mi para 29/11, 30/11 e 01/12 (20 por dia); garimpo de ~150 Reels em `pesquisa-gringos.md`.
 
 ## CTAs sempre diferentes (regra do usuário)
 - A palavra-chave continua sendo SEMPRE uma das 20 da tabela acima (automação Youze já configurada; não inventar palavra nova).

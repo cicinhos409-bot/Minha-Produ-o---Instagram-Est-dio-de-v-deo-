@@ -248,3 +248,74 @@
 218 PASSO — [salvar + passo a passo] 🔦 Salva essa, que um dia você vai precisar. Quer o passo a passo pra animar dicas assim? Comenta PASSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
 219 QUERO — [pergunta (até quantos anos você queria viver?)] ⏳ Até quantos anos você queria viver? Responde aí e comenta QUERO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
 220 VÍDEO — [sem câmera (animar sem câmera nenhuma)] 📖 Quer animar umas assim, sem câmera nenhuma? Comenta VÍDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+
+221 TURBINA — [pergunta de coragem (você acelerava pra pousar?)] ✈️ Você teria coragem de acelerar pra pousar? Comenta TURBINA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+222 QUADRO — [mandar pra alguém (pergunta pro avô)] 🎞️ Manda pro seu avô e pergunta se ele já viu um desses. Comenta QUADRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+223 JANELA — [marcar amigo (o que não acorda nem com três despertadores)] ⏰ Marca aquele amigo que não acorda nem com três despertadores. Comenta JANELA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+224 CANETA — [bastidor (montei peça por peça com IA, sem desenhar)] 🥔 Montei essa batata peça por peça com IA, sem desenhar nada. Comenta CANETA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+225 SOL — [salvar (repara no próximo chiclete da calçada)] 🎨 Salva e repara no próximo chiclete que você ver na calçada. Comenta SOL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+226 ORIGEM — [pergunta (escreveria com tinta de fumaça?)] 🖊️ Você escreveria com uma tinta feita de fumaça? Comenta ORIGEM que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+227 POLVO — [A/B (quem foi mais esperto?)] 🐦‍⬛ Quem foi mais esperto: o corvo ou quem montou a armadilha? Comenta POLVO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+228 LUA — [mandar pra alguém (quem acha que tartaruga chora de tristeza)] 🐢 Manda pra quem acha que tartaruga chora de tristeza. Comenta LUA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+229 VIDEO — [reação / replay (piscou e perdeu?)] 👀 Piscou e perdeu? Assiste de novo e comenta VIDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+230 ESTILOS — [reflexão + marcar (quem precisa ouvir isso)] ⚪ Marca alguém que precisa ver o resto da camiseta hoje. Comenta ESTILOS que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+231 SISTEMA — [A/B (deixa ou leva pra fora?)] 🕷️ E aí: você deixa a aranha no canto ou leva pra fora? Comenta SISTEMA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+232 ROTEIRO — [chute numérico (quanto você chutou?)] 📐 Quanto você tinha chutado antes da resposta: 14 ou 20 centímetros? Comenta ROTEIRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+233 CANAL — [escala (coragem de provar de 0 a 10)] 🥞 Coragem de provar essa panqueca, de zero a dez? Comenta CANAL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+234 DARK — [A/B (comeria ou pedia pizza?)] 🍜 Comeria esse macarrão de água-viva ou pedia uma pizza? Comenta DARK que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+235 ANIMADO — [pedido do público (que bicho animar)] 🦅 Que outro bicho caçador você quer ver animado assim? Comenta ANIMADO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+236 CURIOSO — [desafio (percebeu o erro antes dele?)] 🥥 Percebeu o erro antes dele? Confessa aqui e comenta CURIOSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+237 SEGREDO — [reação (dá pra acreditar?)] 🥛 O leite do café da manhã virando faca: dá pra acreditar? Comenta SEGREDO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+238 PASSO — [pergunta divertida (pra onde levaria a cidade?)] 🏙️ Se a sua cidade andasse, pra onde você levaria ela? Comenta PASSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+239 QUERO — [marcar amigo (quem divide até o sorvete)] 🍨 Marca aqui quem divide até o sorvete com você. Comenta QUERO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+240 VÍDEO — [A/B (nojento ou genial?)] 🐌 Nojento ou genial? Escolhe um e comenta VÍDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+241 TURBINA — [salvar (pra próxima viagem)] 🧳 Salva pra próxima viagem e comenta TURBINA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+242 QUADRO — [pergunta pessoal (já levou picada?)] 🐝 Já levou picada de abelha? Conta aqui e comenta QUADRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+243 JANELA — [mandar pra alguém (amigo que vive na praia)] 🐋 Manda pro amigo que vive na praia e comenta JANELA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+244 CANETA — [pergunta divertida (ia querer um dente de titânio?)] 🦷 Você ia querer um dente de titânio? Responde aí e comenta CANETA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+245 SOL — [marcar amigo (quem reclama de escada)] 🪜 Marca quem reclama de escada e comenta SOL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+246 ORIGEM — [série / parte 2 (o cuco, pássaro do mesmo golpe)] 🐟 Quer a parte dois com o cuco, o pássaro desse golpe? Comenta ORIGEM que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+247 POLVO — [bastidor (animei a enchente com IA, sem filmar)] 🌊 Essa enchente inteira eu animei com IA, sem filmar nada. Comenta POLVO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+248 LUA — [pergunta (quanto tempo levou pra sacar?)] 🔥 Quanto tempo você levou pra sacar o truque? Responde aí e comenta LUA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+249 VIDEO — [objeção (não precisa ser animador)] 🪵 Acha que precisa ser animador pra fazer um vídeo desses? Não precisa. Comenta VIDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+250 ESTILOS — [A/B (teletransporte: legal ou assustador?)] 🧠 Ver todo mundo se teletransportando: legal ou assustador? Comenta ESTILOS que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+251 SISTEMA — [pergunta pessoal (já levou picada de mutuca?)] 🪰 Já levou ferroada de mutuca? Conta onde foi e comenta SISTEMA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+252 ROTEIRO — [pergunta de opinião (que dimensão a gente não vê?)] 🧢 E se existir uma dimensão que a gente também não vê? Comenta ROTEIRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+253 CANAL — [mandar pra alguém (amigo que nunca confere a chuteira)] 🐍 Manda pro amigo que calça a chuteira sem nem olhar dentro. Comenta CANAL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+254 DARK — [salvar + cuidado (corte fundo é com médico)] 🩹 Salva esse pra lembrar: corte fundo é com médico. Comenta DARK que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+255 ANIMADO — [desafio de observação (repara no seu cachorro)] 🐶 Repara no seu cachorro bebendo água hoje e me conta se viu a coluna. Comenta ANIMADO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+256 CURIOSO — [você sabia (bicho brasileiro)] 🐜 Você sabia que esse bicho de língua gigante é brasileiro? Comenta CURIOSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+257 SEGREDO — [pergunta divertida (que parte faria crescer de novo?)] ⭐ Se você pudesse fazer uma parte do corpo crescer de novo, qual seria? Comenta SEGREDO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+258 PASSO — [pergunta de experiência (já pisou num formigueiro?)] 🐜 Já pisou num formigueiro de lava-pés? Conta como foi e comenta PASSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+259 QUERO — [série / parte 3 (formigas)] 🛟 Parte dois das formigas: quer a parte três? Comenta QUERO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+260 VÍDEO — [marcar amigo (o que nunca sorri nas fotos)] 🦷 Marca aquele amigo que nunca sorri nas fotos. Comenta VÍDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+261 TURBINA — [pergunta (sabia da saída secreta?)] 🦞 Você sabia dessa saída secreta? Comenta TURBINA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+262 QUADRO — [marcar amigo (o amigo esquecido)] 🐿️ Marca aquele amigo esquecido e comenta QUADRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+263 JANELA — [salvar (pra mostrar pra criançada)] 🐌 Salva pra mostrar pra criançada e comenta JANELA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+264 CANETA — [pergunta divertida (seria desses que só come a pele?)] 🐻 Você seria desses que só come a pele? Comenta CANETA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+265 SOL — [mandar pra alguém (quem trabalha em laboratório)] 🧪 Manda pra quem trabalha em laboratório e comenta SOL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+266 ORIGEM — [desafio (teria paciência pra fazer?)] 🎣 Você teria paciência pra fazer essa? Comenta ORIGEM que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+267 POLVO — [pedido do público (qual bicho no próximo?)] 🐜 Qual bicho eu explico no próximo? Comenta POLVO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+268 LUA — [bastidor (fiz com IA, sem aparecer)] 🐝 Esse vídeo eu fiz com IA, sem aparecer. Comenta LUA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+269 VIDEO — [teste e conta (testa e me conta se deu certo)] 🍌 Testa aí e me conta se deu certo. Comenta VIDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+270 ESTILOS — [objeção (não sabe desenhar? dá sim)] 🐦‍⬛ Acha que dá pra fazer um desses sem saber desenhar? Dá sim. Comenta ESTILOS que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+271 SISTEMA — [mandar pra alguém (quem não usa cinto atrás)] 🚗 Manda pra quem não usa cinto no banco de trás e comenta SISTEMA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+272 ROTEIRO — [desafio (desafia alguém hoje)] ❌⭕ Desafia alguém hoje e vê se ele percebe. Comenta ROTEIRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+273 CANAL — [A/B (imaginava maior ou menor?)] 💧 Você imaginava maior ou menor? Comenta CANAL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+274 DARK — [bastidor (fiz com IA, sem filmar cobra)] 🐍 Esse vídeo eu fiz com IA, sem filmar nenhuma cobra. Comenta DARK que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+275 ANIMADO — [série / pedido (língua dos bichos — quer a do camaleão?)] 🐦 Já mostrei a língua do tamanduá. Quer a do camaleão no próximo? Comenta ANIMADO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+276 CURIOSO — [você sabia (sabia dessa?)] 👀 Sabia dessa? Comenta CURIOSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+277 SEGREDO — [marcar amigo (o que sempre ganha nesse jogo)] ✂️ Marca aquele amigo que sempre ganha de você nesse jogo e comenta SEGREDO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+278 PASSO — [pergunta divertida (qual fruta você colocaria?)] 🍑 Qual fruta você colocaria na sua? Comenta PASSO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+279 QUERO — [mandar pra alguém (quem sonha com Paris)] 🗼 Manda pra quem sonha em conhecer Paris e comenta QUERO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+280 VÍDEO — [pergunta de experiência (já apagou com pão?)] ✏️ Você já apagou com pão? Comenta VÍDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+281 TURBINA — [pergunta direta (você entraria nele?)] 🛗 Você entraria nele? Comenta TURBINA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+282 QUADRO — [salvar (salva pro próximo aniversário)] 🎂 Salva pro próximo aniversário e comenta QUADRO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+283 JANELA — [você sabia (sabia dessa?)] 🚂 Sabia dessa? Comenta JANELA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+284 CANETA — [desafio (tenta aí e me conta)] 🍎 Tenta aí e me conta se conseguiu. Comenta CANETA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+285 SOL — [pergunta divertida (teria paciência de esperar 2 anos?)] 🍍 Você teria paciência de esperar dois anos? Comenta SOL que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+286 ORIGEM — [marcar amigo (quem tem um salsicha)] 🐶 Marca alguém que tem um salsicha e comenta ORIGEM que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+287 POLVO — [bastidor (fiz com IA, sem mergulhar)] 🐍 Esse vídeo eu fiz com IA, sem mergulhar. Comenta POLVO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+288 LUA — [série / pedido (quer mais truques de sobrevivência antigos?)] 🌊 Quer mais truques de sobrevivência antigos? Comenta LUA que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+289 VIDEO — [objeção (não precisa saber animar)] 🥔 Pra fazer um vídeo assim você nem precisa saber animar. Comenta VIDEO que eu te mando no direct onde aprender a fazer os seus vídeos animados.
+290 ESTILOS — [A/B (time das abelhas ou da vespa?)] 🐝 Time das abelhas ou da vespa? Comenta ESTILOS que eu te mando no direct onde aprender a fazer os seus vídeos animados.
