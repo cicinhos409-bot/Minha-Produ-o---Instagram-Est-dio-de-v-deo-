@@ -60,7 +60,7 @@ O "transição entre cenas" sumiu como motivo. O que sobra fora do 3D direto é 
 ### 3.1 Paradas inteiras
 1. **UMBRA fechado no navegador** (~16h55 → ~20h40): **~3 h 45 min** sem nada andar. Três agentes de cena e um de pesquisa ficaram parados.
 2. **Limite de uso de 5 h do Claude** (~17h10 → 19h, todos os agentes juntos): ~2 h, em parte sobreposto ao item 1.
-3. **"O UMBRA está atendendo 3 pedidos" travado** (~16h00 → 16h40): o contador ficou em 3 sem nada rodando, nem tela ocupada nem render. Até `reload_app` era recusado; só destravou com o seu F5. ~40 min.
+3. **"O UMBRA está atendendo 3 pedidos" travado** (~16h00 → 16h40): o contador ficou em 3 sem nada rodando, nem tela ocupada nem render. Até `reload_app` era recusado; só destravou com o seu F5. ~40 min. Repetiu às 21h45 com "atendendo 8 pedidos".
 4. **Agentes interrompidos** quando você mandou mensagem às 21h20: 276–290 e 293–300 pararam no meio.
 
 ### 3.2 Atritos repetidos (minutos por vez, várias vezes)
@@ -116,7 +116,7 @@ Todos os 57 foram aceitos sem aviso, com fidelidade ao original plano a plano, C
 2. **Modelos prontos de objetos e bichos** (celular com tela, carro, avião, ferramentas, utensílios, abelha/formiga/pássaro/peixe/cachorro com partes animáveis) e **materiais de terreno** (areia, terra, grama, neve, água opaca/estilizada). Grama e chão como material, não como milhares de cópias.
 3. **Plano mais compacto**: macros no plano (ex.: `personagem`, `segurar`, `repetir_area` sem contar no limite de 6000, `penas`, `formigueiro`). Plano menor = menos tokens = menos limite de uso do Claude e envio sem timeout.
 4. **Prévia leve e rápida**: 1–3 quadros em baixa resolução por padrão e escolha dos tempos exatos; nunca vir preta. Não ocupar slot por minutos.
-5. **Fila em vez de erro**: quando houver 3 pedidos, entrar numa fila e responder "na fila (posição N)" em vez de "atendendo 3 pedidos". O contador precisa **soltar o slot no timeout** (hoje ficou preso 40 min) e `reload_app` não pode ser bloqueado por ele.
+5. **Fila em vez de erro**: quando houver 3 pedidos, entrar numa fila e responder "na fila (posição N)" em vez de "atendendo 3 pedidos". O contador precisa **soltar o slot no timeout** (hoje ficou preso 40 min, e de novo às 21h45) e `reload_app` não pode ser bloqueado por ele.
 6. **Resposta garantida**: toda ação que der timeout devolver depois "aplicou / não aplicou" (por id da operação), para não repetir às cegas nem duplicar. Patch grande aplicado em partes no servidor.
 7. **UMBRA sempre aberto**: um modo "aba de produção" que avisa (ou reabre sozinho) quando a aba fecha, e grava com a aba escondida sem perder velocidade. Só hoje foram ~3 h 45 parados.
 8. **CTA em html também no caminho rápido**: os ~6 s de "sem 3D na tela" (avatar + seta) são o que sobra fora do 3D direto; cachear essa camada.
