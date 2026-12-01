@@ -4,8 +4,6 @@ Responda sempre em português. Leia este arquivo antes de escrever roteiros, leg
 
 **Autonomia (regra do usuário):** não pedir confirmação nem escolhas ao usuário durante a produção — decidir pelo melhor caminho, fazer e só relatar o resultado.
 
-**Relatório pendente (29/11):** `relatorio-29-11.md` lista os gargalos e melhorias da plataforma UMBRA. Lembrar o usuário dele em toda sessão nova; apagar o arquivo e este aviso só quando ele disser que implementou.
-
 **Meta diária de produção (regra do usuário, desde 30/11):** a cada dia, produzir **50 Reels**; batendo 50, ir para **80**; batendo 80, ir para **100**. Começar cedo e produzir até a noite, sem parar entre lotes.
 
 **Duração e qualidade (regra do usuário, desde 30/11):** Reels de **no máximo 40 s** (roteiro com a CTA ~650–700 caracteres; escolher virais originais de até ~32 s). Ainda só virais **> 10 mi**. **Qualidade máxima e micro detalhes** nas cenas: objeto que o personagem segura fica preso na mão (filho da mão, com a mão fechada em volta) e nunca atravessa o rosto ou o corpo (copo encosta na boca, não entra na cara); chão e cenário com material certo (areia, terra, grama, água) e não caixa lisa; personagens com proporção, roupa e expressão próximas do original (evitar o visual "boneco de Roblox" genérico); conferir na prévia os momentos de contato (pegar, beber, segurar, sentar, tocar) antes de enviar.
