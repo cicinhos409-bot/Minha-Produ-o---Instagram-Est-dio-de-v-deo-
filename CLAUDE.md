@@ -16,7 +16,7 @@ Responda sempre em português. Leia este arquivo antes de escrever roteiros, leg
 - Roteiros modelados em `referencia-junior.md` (@junior_c_alves): gancho de choque, tour pelos agentes com função de cada um, prova ao vivo na tela, humor, conta de dinheiro/tempo, CTA de uma palavra. 30–40 s (110–150 palavras).
 - Sem promessa de ganho e sem números inventados: só mostrar o que os agentes realmente fazem na tela.
 
-### Palavras de venda (novas — trocar na Youze; confirmar a lista com o usuário antes de mexer na automação)
+### Palavras de venda (ATIVAS na Youze desde 03/12, configuradas pelo usuário; link → landing do UMBRA)
 | # | Palavra | Quando usar |
 |---|---|---|
 | 1 | AGENTES | tour geral pelos agentes |
