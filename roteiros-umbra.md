@@ -43,3 +43,19 @@ Estrutura (ver `referencia-junior.md`): gancho de choque → tour/prova ao vivo 
 ## U10 · COMECAR — "pra quem tá começando do zero"
 **Fala:** Se você tá começando do zero e acha que precisa de câmera, editor e equipe pra criar conteúdo, presta atenção. Eu também achava. Hoje eu tenho isso aqui: um prédio de agentes de inteligência artificial. Eu peço, o Ulisses organiza, a equipe faz e eu só aprovo. Pesquisa, roteiro, narração, edição e postagem. Tudo num lugar só. Não precisa saber editar e nem aparecer. Se você quer começar assim, comenta COMECAR que eu te chamo no direct.
 **Tela:** drone afastado → aproxima até a Sala Executiva → isométrica com todos os nomes.
+
+## Narrações prontas (Gemini Charon, 03/12) — pasta `Audios/UMBRA/`
+| Reel | Palavra | Arquivo | Duração |
+|---|---|---|---|
+| U02 | EQUIPE | narracao-gemini-1796310055711.wav | 38,0 s |
+| U03 | JARVIS | narracao-gemini-1796310073396.wav | 37,2 s |
+| U04 | TIKTOKSHOP | narracao-gemini-1796310090877.wav | 36,2 s |
+| U05 | DARK | narracao-gemini-1796310106978.wav | 33,1 s |
+| U06 | CLONE | narracao-gemini-1796310142323.wav | 37,9 s |
+| U07 | VENDA | narracao-gemini-1796310157237.wav | 30,8 s |
+| U08 | AUTOMATICO | narracao-gemini-1796310174399.wav | 37,2 s |
+| U09 | YOUTUBE | narracao-gemini-1796310191896.wav | 38,1 s |
+| U10 | COMECAR | narracao-gemini-1796310207981.wav | 32,2 s |
+
+Texto narrado = a fala acima, com pequenos ajustes de duração (U05 "Olha essa equipe… trabalhando enquanto eu faço outra coisa"; U06 "Não fica com vergonha… / pijama"; U07 "Nessa empresa tem um time… nenhum deles existe"; U08 "com a piscina… eles não param"; U09 "Eu só escolho o tema"; U10 "Só precisa saber o que quer pedir").
+Falta: gravar a tela de cada um (aba do QG livre) e montar no editor.
