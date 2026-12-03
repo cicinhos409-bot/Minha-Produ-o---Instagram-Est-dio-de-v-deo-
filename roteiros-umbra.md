@@ -2,9 +2,11 @@
 
 Estrutura (ver `referencia-junior.md`): gancho de choque → tour/prova ao vivo na tela → humor → conta de tempo/dinheiro → CTA de uma palavra. 30–40 s (110–140 palavras). Sem promessa de ganho; só o que os agentes fazem na tela. Cada roteiro traz a "direção de tela" (o que gravar no prédio enquanto a fala acontece).
 
-## U01 · AGENTES — "13 funcionários que não existem"
-**Fala:** Eu tenho treze funcionários trabalhando num prédio, e nenhum deles existe. No terceiro andar fica o Ulisses, o gerente: eu mando um pedido e ele distribui pra equipe. O Urubu caça o que tá viralizando. A Úrsula escreve o roteiro. O Uirapuru narra. A Unhinha edita. O Urgêncio posta. A Ulalá responde os comentários e os directs. E o Uóuro manda o link pra quem quer comprar. Ninguém chega atrasado, ninguém pede aumento e ninguém esquenta peixe no micro-ondas. E eu? Só aprovo. Se você quer uma equipe dessas trabalhando pra você, comenta AGENTES que eu te mando no direct.
-**Tela:** drone chegando no prédio → isométrica com os nomes → cada agente em close quando é citado (câmera agente) → cobertura com o "Chefe · Dono" no final.
+## U01 · AGENTES — "13 funcionários que não existem" ✅ PRONTO (03/12)
+**Fala (narrada, Gemini Charon, 40,6 s):** Eu tenho treze funcionários, e nenhum deles existe. Cada um trabalha numa casa dessa cidade. O Ulisses é o gerente: eu mando um pedido e ele distribui pra equipe. O Urubu caça o que tá viralizando. A Úrsula escreve o roteiro. O Uirapuru narra. A Unhinha edita. O Urgêncio posta. A Ulalá responde os comentários e os directs. E o Uóuro manda o link pra quem quer comprar. Ninguém chega atrasado, ninguém pede aumento e ninguém esquenta peixe no micro-ondas. E eu? Só aprovo. Quer uma equipe dessas trabalhando pra você? Comenta AGENTES que eu te mando no direct.
+**Tela:** drone da Cidade → cada agente em close (seletor do modo tela cheia + ângulo Lateral/Ombro) no momento em que é citado → cobertura no final.
+**Arquivos (pasta Umbra):** gravação `Gravacoes_Chrome/UMBRA/u01-agentes-v3-20261203-114207 (mp4).mp4`; narração `Audios/UMBRA/narracao-gemini-1796309144494.wav`; Reel final `Reels UMBRA/U01 AGENTES - 13 funcionarios que nao existem*.mp4` (1080x1920, 40,8 s).
+**Legenda:** Comenta AGENTES que eu te mando no direct 👇
 
 ## U02 · EQUIPE — "escala 7x0"
 **Fala:** Enquanto todo mundo discute a escala seis por um, a minha equipe trabalha na escala sete por zero. Sete dias, vinte e quatro horas, zero folga. Não pede aumento, não traz atestado na segunda e nunca fala "isso não é minha função". Olha o Urubu agora, puxando as pautas do dia. A Úrsula já pegou e tá escrevendo o roteiro. Daqui a pouco a Unhinha edita e o Urgêncio posta. Tudo isso sem eu encostar no celular. São agentes de inteligência artificial, cada um com uma função, dentro de um prédio que trabalha por mim. Quer uma equipe dessas? Comenta EQUIPE que eu te chamo no direct.

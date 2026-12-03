@@ -41,6 +41,20 @@ Responda sempre em português. Leia este arquivo antes de escrever roteiros, leg
 | 20 | QUERO | genérica |
 Regra: uma palavra por Reel, sem repetir a mesma em Reels seguidos; registrar no histórico qual Reel usou qual palavra. Na Youze, cadastrar também a forma com acento quando existir (ESCRITÓRIO, AUTOMÁTICO, ROBÔ, COMEÇAR) se a automação diferenciar acento.
 
+### Histórico Reels UMBRA (palavra de venda)
+| Reel | Tema | Palavra |
+|---|---|---|
+| U01 | 13 funcionários que não existem (tour pelos agentes) | AGENTES |
+
+### Pipeline dos Reels UMBRA (gravação de tela)
+- Gravar a aba do UMBRA com `ext_record_start` (tabCapture, 30 fps, sem áudio) → `ext_record_stop` em `Gravacoes_Chrome/UMBRA`.
+- Câmera por agente: `qg_ui_fullscreen(true)` → `ext_select_option(text "Agente", option "<nome>")` → `ext_click("2 · Ombro" ou "3 · Lateral")`. NÃO fechar o painel do agente nem usar `qg_ui_minimize_agent` (a câmera volta pro Ulisses). Frente costuma esconder o rosto atrás do monitor; Lateral do Uirapuru bate na parede (usar Ombro).
+- Não gravar enquanto o usuário usa a aba do Umbriel.
+- O webm do navegador não decodifica no editor: converter com `estudio_editor_compress_video(path, height 1080, saveToFolder)` para MP4.
+- Montagem: editor do Estúdio (styleId `claude:63-ia-moldura-pop-comeca-com-dois-minutos`), tudo de uma vez via `estudio_editor_import_json` e `estudio_editor_save`. Vídeo 1920x1080 em caixa w 3413 h 1920 y 840 (x = 540 − (srcX − 960)·1,778 para reenquadrar). Faixa preta no topo com o nome do agente, legenda de 3 palavras, CTA vermelho "COMENTA PALAVRA" nos últimos 3 s.
+- Narração: ElevenLabs sem crédito → Gemini Charon (`audio_gemini_narrate`).
+- A prévia (`estudio_editor_frame`) só desenha o vídeo perto da agulha: dar `seek` antes; quadro preto longe da agulha não é erro.
+
 ## Estratégia antiga (funil ODR, até 03/12)
 - Afiliado do **Estúdio de Vídeos (@yurizandotv)**: curso + ferramenta para criar vídeos animados com IA, sem aparecer e sem editar.
 - Preço R$ 297, comissão 80% (≈ R$ 237,60 por venda). Meta inicial: 5 vendas (R$ 1.188).
