@@ -10,14 +10,45 @@ Responda sempre em português. Leia este arquivo antes de escrever roteiros, leg
 
 **Duração e qualidade (regra do usuário, desde 30/11):** Reels de **no máximo 40 s** (roteiro com a CTA ~650–700 caracteres; escolher virais originais de até ~32 s). Ainda só virais **> 10 mi**. **Qualidade máxima e micro detalhes** nas cenas: objeto que o personagem segura fica preso na mão (filho da mão, com a mão fechada em volta) e nunca atravessa o rosto ou o corpo (copo encosta na boca, não entra na cara); chão e cenário com material certo (areia, terra, grama, água) e não caixa lisa; personagens com proporção, roupa e expressão próximas do original (evitar o visual "boneco de Roblox" genérico); conferir na prévia os momentos de contato (pegar, beber, segurar, sentar, tocar) antes de enviar.
 
-## Estratégia (funil ODR)
+## Estratégia nova (desde 03/12): vender o UMBRA com os agentes
+- Produto: **UMBRA Clip Shop** (plataforma + empresa de agentes Jarvis/UMBRA QG). Destino do funil: landing **https://umbra-clip-shop.vercel.app/#/**.
+- Funil: Reel com os agentes trabalhando → pessoa comenta a PALAVRA → automação Youze (responde, pede para seguir, manda o link da landing do UMBRA).
+- Roteiros modelados em `referencia-junior.md` (@junior_c_alves): gancho de choque, tour pelos agentes com função de cada um, prova ao vivo na tela, humor, conta de dinheiro/tempo, CTA de uma palavra. 30–40 s (110–150 palavras).
+- Sem promessa de ganho e sem números inventados: só mostrar o que os agentes realmente fazem na tela.
+
+### Palavras de venda (novas — trocar na Youze; confirmar a lista com o usuário antes de mexer na automação)
+| # | Palavra | Quando usar |
+|---|---|---|
+| 1 | AGENTES | tour geral pelos agentes |
+| 2 | EQUIPE | "tenho uma equipe 7x0 que não existe" |
+| 3 | ESCRITORIO | o prédio/escritório 3D trabalhando |
+| 4 | JARVIS | o gerente que recebe o pedido e distribui |
+| 5 | UMBRA | demonstração da plataforma |
+| 6 | VENDA | agentes focados em vender (links, ofertas, directs) |
+| 7 | TIKTOKSHOP | achar produtos, criativos e postagens do TikTok Shop |
+| 8 | DARK | canal dark sem aparecer |
+| 9 | YOUTUBE | canal no YouTube (roteiro, narração, títulos, thumbs) |
+| 10 | INSTAGRAM | perfis do Instagram no automático |
+| 11 | CHAVES | conectar as chaves de API / ligar os agentes |
+| 12 | AUTOMATICO | postar e responder sem encostar no celular |
+| 13 | ROBO | "um robô faz isso por mim" |
+| 14 | CLONE | avatar/clone que grava no seu lugar |
+| 15 | VOZ | narração e voz clonada |
+| 16 | VIRAL | caçar e testar o que viraliza |
+| 17 | ROTEIRO | agente roteirista |
+| 18 | COMECAR | iniciantes ("quero começar do zero") |
+| 19 | ACESSO | quero acesso à plataforma |
+| 20 | QUERO | genérica |
+Regra: uma palavra por Reel, sem repetir a mesma em Reels seguidos; registrar no histórico qual Reel usou qual palavra. Na Youze, cadastrar também a forma com acento quando existir (ESCRITÓRIO, AUTOMÁTICO, ROBÔ, COMEÇAR) se a automação diferenciar acento.
+
+## Estratégia antiga (funil ODR, até 03/12)
 - Afiliado do **Estúdio de Vídeos (@yurizandotv)**: curso + ferramenta para criar vídeos animados com IA, sem aparecer e sem editar.
 - Preço R$ 297, comissão 80% (≈ R$ 237,60 por venda). Meta inicial: 5 vendas (R$ 1.188).
 - Funil: Reel → pessoa comenta a PALAVRA-CHAVE → automação Youze (responde comentário, pede para seguir, manda o link) → VSL https://estudio-de-video.vercel.app → checkout Kiwify (afid=PlkfAbG9).
 - Perfil: @cicero.cf.ofcl. Agendamento: JetPost (workspace "Meu Instagram - Estúdio De Vídeo"). Vídeos: UMBRA Clip Shop → Estúdio de Vídeos (estilo sugerido: Kinetic Noir, preto + verde-limão).
 - Narração: desde 26/11 (Rodada 10, lote 2 em diante) usar **ElevenLabs** (pedido do usuário; substitui a regra antiga "nunca ElevenLabs"), voz **Matheus** (voiceId F7823wtD50WK1gnmgBk5, eleven_multilingual_v2, pt, stability 0.5, similarity 0.75, style 0.2, speed ~1.1). Antes: Cartesia (voz Rafael) desde o Reel 130 e KikiVoice L007 quando a Cartesia ficou sem créditos. Arquivo na pasta do Umbra como `Audios/reelNN.mp3`.
 
-## Palavras-chave (automação Youze "Reels - Rodizio 20 palavras v3", id 0acc7eb8-11dd-42c3-be22-e7fa6ace9b8e)
+## Palavras-chave ANTIGAS (até 03/12; automação Youze "Reels - Rodizio 20 palavras v3", id 0acc7eb8-11dd-42c3-be22-e7fa6ace9b8e)
 Só estas 20 disparam a DM. Todo roteiro/legenda deve usar UMA delas no CTA ("Comenta PALAVRA que eu te mando no direct").
 
 | # | Palavra | Uso sugerido |
