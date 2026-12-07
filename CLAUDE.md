@@ -45,6 +45,16 @@ Regra: uma palavra por Reel, sem repetir a mesma em Reels seguidos; registrar no
 | Reel | Tema | Palavra |
 |---|---|---|
 | U01 | 13 funcionários que não existem (tour pelos agentes) | AGENTES |
+| U02 | Escala 7x0 | EQUIPE |
+| U03 | O gerente que recebe meu pedido | JARVIS |
+| U04 | Achar produto sem rolar o feed | TIKTOKSHOP |
+| U05 | Canal dark sem aparecer | DARK |
+| U07 | O time que só pensa em vender | VENDA |
+| U08 | Ninguém encostou no celular | AUTOMATICO |
+| U09 | Título, thumb e roteiro sem esforço | YOUTUBE |
+| U10 | Pra quem tá começando do zero | COMECAR |
+
+Versões do Estúdio (estilo "Short documentário", 720p, 24–37 s, em `Reels UMBRA/Estudio/`) dos U01–U10 (sem U06) agendadas no Instagram em 07/12, de 11:10 às 17:50 (a cada 50 min). U06 (CLONE) não foi gerado no Estúdio.
 
 ### Pipeline dos Reels UMBRA (gravação de tela)
 - Gravar a aba do UMBRA com `ext_record_start` (tabCapture, 30 fps, sem áudio) → `ext_record_stop` em `Gravacoes_Chrome/UMBRA`.
